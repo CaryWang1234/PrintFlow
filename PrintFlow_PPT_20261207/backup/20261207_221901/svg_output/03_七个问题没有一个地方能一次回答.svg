@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="page-background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  <rect id="baseline-rule" data-pptx-role="decoration" x="64" y="48" width="2" height="624" fill="#17324D" />
+
+  <g id="page-header" data-pptx-bounds="88 58 1128 96">
+    <text x="88" y="76" font-size="18" fill="#5A6876"><tspan fill="#17324D" font-weight="700">03</tspan> / 问题从哪里来</text>
+    <text x="88" y="126" font-size="42" font-weight="700" fill="#17324D">那七个问题，没有一个地方能一次回答</text>
+    <rect x="88" y="150" width="1128" height="1" fill="#D9E0E7" />
+  </g>
+
+  <g id="scene-lead" data-pptx-bounds="88 190 1128 36">
+    <text x="88" y="214" font-size="24" fill="#1E2833">机器人上很多零件都是 3D 打印出来的，为了赶进度会同时开好几台机器</text>
+  </g>
+
+  <g id="scene-photo" data-pptx-bounds="88 246 604 340">
+    <image x="88" y="246" width="604" height="340" href="../images/image_001.png" />
+  </g>
+
+  <g id="seven-questions" data-pptx-bounds="724 246 492 340">
+    <text x="724" y="274" font-size="18" font-weight="700" fill="#E08A1E">1</text>
+    <text x="748" y="274" font-size="22" fill="#1E2833">这台机器在线吗</text>
+    <text x="724" y="322" font-size="18" font-weight="700" fill="#E08A1E">2</text>
+    <text x="748" y="322" font-size="22" fill="#1E2833">在打什么</text>
+    <text x="724" y="370" font-size="18" font-weight="700" fill="#E08A1E">3</text>
+    <text x="748" y="370" font-size="22" fill="#1E2833">还剩多久</text>
+    <text x="724" y="418" font-size="18" font-weight="700" fill="#E08A1E">4</text>
+    <text x="748" y="418" font-size="22" fill="#1E2833">这个零件属于机器人哪个部分</text>
+    <text x="724" y="466" font-size="18" font-weight="700" fill="#E08A1E">5</text>
+    <text x="748" y="466" font-size="22" fill="#1E2833">谁负责</text>
+    <text x="724" y="514" font-size="18" font-weight="700" fill="#E08A1E">6</text>
+    <text x="748" y="514" font-size="22" fill="#1E2833">是不是最新版本</text>
+    <text x="724" y="562" font-size="18" font-weight="700" fill="#E08A1E">7</text>
+    <text x="748" y="562" font-size="22" fill="#1E2833">打印完装了没有</text>
+  </g>
+
+  <g id="scene-takeaway" data-pptx-bounds="724 592 492 52">
+    <rect x="724" y="596" width="492" height="1" fill="#D9E0E7" />
+    <text x="724" y="632" font-size="30" font-weight="700" fill="#17324D">以前没有一个地方能一次回答</text>
+  </g>
+
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="88 660 1128 24" fill="#5A6876" font-size="16">
+    <text x="88" y="676">PrintFlow</text>
+    <text x="1216" y="676" text-anchor="end">03 / 13</text>
+  </g>
+</svg>

@@ -1,0 +1,66 @@
+
+[SCAN] Checking 12 SVG file(s)...
+
+[OK] 01_封面.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 02_设备一多管理就成了问题.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 03_七个问题没有一个地方能一次回答.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 04_PrintFlow是什么.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 05_打印完成只是中间一步.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 06_AI共创的分工.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 07_AI会出错所以验证是我的工作.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 08_六个要素对照表.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 09_同一套模型能落到哪里.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 10_现在还差什么.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 11_成果与验证.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 12_收获与下一步.svg - Passed
+   viewBox: 0 0 1280 720
+
+================================================================================
+[SUMMARY] Check Summary
+================================================================================
+
+Total files: 12
+  [OK] Fully passed: 12 (100%)
+  [WARN] With warnings: 0 (0%)
+  [ERROR] With errors: 0 (0%)
+
+Provenance categories:
+  blocking: 0          hard findings; gate also requires exit 0
+  introduced: 0        advisory; new or changed
+  inherited: 0         informational; prototype-identical
+  source-import: 0     informational; source-conversion loss
+
+[CARRIERS] Actual-use receipt (informational; not a quota)
+  Pages: 12 | text: 206 | images: 5 | icons: 27
+  Geometry: SVG elements 92 | native presets 7 | page-frame elements 24 | marker uses 0
+  Effects: inline emphasis 11 (pages 11) | gradients 0 (pages 0) | filters 0 (pages 0) | text effects 0 (pages 0)
+  Native objects: charts 0 | tables 1 | formulas 0
+  Presets: chevron x5, rightArrow x2
+  Relationship pages: 12 (§IX names order / link / parent / membership) | pages carrying a preset or connector: 2
+  Largest image-frame share on image pages: 17.2%–25.6%
+
+[OK] spec_lock anchor comparison: no additional contextual colors/fonts or out-of-band font sizes
+
+[REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json

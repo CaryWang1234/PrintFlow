@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="page-background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  <rect id="baseline-rule" data-pptx-role="decoration" x="64" y="48" width="2" height="624" fill="#17324D" />
+
+  <g id="page-header" data-pptx-bounds="88 58 1128 146">
+    <text x="88" y="76" font-size="18" fill="#5A6876"><tspan fill="#17324D" font-weight="700">09</tspan> / 从专用到通用</text>
+    <text x="88" y="126" font-size="42" font-weight="700" fill="#17324D">只要设备共享、任务多方提交、<tspan x="88" dy="50">成果需要被追踪，这套模型就有用</tspan></text>
+    <rect x="88" y="200" width="1128" height="1" fill="#D9E0E7" />
+  </g>
+
+  <g id="scenario-school" data-pptx-bounds="88 232 360 354">
+    <rect x="88" y="232" width="360" height="354" fill="#F7F9FB" />
+    <use data-icon="tabler-outline/school" x="104" y="248" width="36" height="36" fill="#17324D" />
+    <text x="104" y="320" font-size="24" font-weight="700" fill="#17324D">学校创客空间</text>
+    <rect x="104" y="336" width="328" height="1" fill="#D9E0E7" />
+    <text x="104" y="366" font-size="18" font-weight="700" fill="#4C7FA6">现状</text>
+    <text x="104" y="394" font-size="22" fill="#1E2833">几台打印机分散在不同<tspan x="104" dy="26">教室，谁在用不知道</tspan></text>
+    <text x="104" y="462" font-size="18" font-weight="700" fill="#4C7FA6">对应能力</text>
+    <text x="104" y="490" font-size="22" fill="#1E2833">设备状态集中在一页<tspan x="104" dy="26">任务排队不靠口头</tspan><tspan x="104" dy="26">谁提交谁负责有记录</tspan><tspan x="104" dy="26">文件留在服务器上</tspan></text>
+  </g>
+
+  <g id="scenario-farm" data-pptx-bounds="472 232 360 354">
+    <rect x="472" y="232" width="360" height="354" fill="#F7F9FB" />
+    <use data-icon="tabler-outline/building-factory" x="488" y="248" width="36" height="36" fill="#17324D" />
+    <text x="488" y="320" font-size="24" font-weight="700" fill="#17324D">打印农场</text>
+    <rect x="488" y="336" width="328" height="1" fill="#D9E0E7" />
+    <text x="488" y="366" font-size="18" font-weight="700" fill="#4C7FA6">现状</text>
+    <text x="488" y="394" font-size="22" fill="#1E2833">几十个机位同时在跑<tspan x="488" dy="26">订单进度全靠问</tspan></text>
+    <text x="488" y="462" font-size="18" font-weight="700" fill="#4C7FA6">对应能力</text>
+    <text x="488" y="490" font-size="22" fill="#1E2833">队列按优先级自动推进<tspan x="488" dy="26">预计完成时间可查</tspan><tspan x="488" dy="26">错误码直接定位到机位</tspan><tspan x="488" dy="26">改版文件对应到订单</tspan></text>
+  </g>
+
+  <g id="scenario-lab" data-pptx-bounds="856 232 360 354">
+    <rect x="856" y="232" width="360" height="354" fill="#F7F9FB" />
+    <use data-icon="tabler-outline/flask" x="872" y="248" width="36" height="36" fill="#17324D" />
+    <text x="872" y="320" font-size="24" font-weight="700" fill="#17324D">课程与实验室</text>
+    <rect x="872" y="336" width="328" height="1" fill="#D9E0E7" />
+    <text x="872" y="366" font-size="18" font-weight="700" fill="#4C7FA6">现状</text>
+    <text x="872" y="394" font-size="22" fill="#1E2833">一个班交上来的文件<tspan x="872" dy="26">分不清是哪一版</tspan></text>
+    <text x="872" y="462" font-size="18" font-weight="700" fill="#4C7FA6">对应能力</text>
+    <text x="872" y="490" font-size="22" fill="#1E2833">对象归属到班级和作者<tspan x="872" dy="26">版本历史可对比可合并</tspan><tspan x="872" dy="26">负责人写在任务上</tspan><tspan x="872" dy="26">成果状态一目了然</tspan></text>
+  </g>
+
+  <g id="common-ground" data-pptx-bounds="88 596 1128 44">
+    <rect x="88" y="596" width="1128" height="44" fill="#F2F5F8" />
+    <rect x="88" y="596" width="4" height="44" fill="#E08A1E" />
+    <text x="108" y="626" font-size="22" fill="#1E2833">共同点：设备共享、任务多方提交、成果需要被追踪</text>
+  </g>
+
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="88 660 1128 24" fill="#5A6876" font-size="16">
+    <text x="88" y="676">PrintFlow</text>
+    <text x="1216" y="676" text-anchor="end">09 / 12</text>
+  </g>
+</svg>

@@ -1,0 +1,129 @@
+{
+  "stage": "stage2",
+  "selection_sha256": "76b07205b35ad1061d57fc40c0e1430b6188fde3d9a1374fa48e85d3fb7ed5ee",
+  "lang": "zh",
+  "recommend": {
+    "delivery_purpose": "balanced",
+    "mode": "custom",
+    "visual_style": "custom",
+    "image_strategy": "custom",
+    "image_usage": ["provided"],
+    "generation_mode": "split"
+  },
+  "page_count": { "value": "14-16" },
+  "image_notes": {
+    "value": "五张真实截图是唯一权威图像来源：图1 备赛现场、图2 系统首页、图3 打印队列、图4 文件管理与上传、图6 AI 辅助开发记录，只用于对应的产品与过程页面，不裁掉关键信息、不改色。封面、章节页与推广场景页使用原生几何与示意图，不使用任何可能被误认为真实照片的图像。默认不使用 AI 生成图，避免插画被评委当作证据。若后续要补实拍，先留占位并标注待补。"
+  },
+  "proactive_speaker_notes": { "value": true },
+  "proactive_custom_animations": { "value": false },
+  "proactive_narration_audio": { "value": false },
+  "refine_spec": { "value": false },
+  "design_spec_depth": { "value": "complete" },
+  "design_directions": {
+    "selected": 0,
+    "candidates": [
+      {
+        "id": "evidence-grid",
+        "name": "证据栅格",
+        "note": "白底瑞士栅格配编辑式细规则，真实界面截图作为证据主体，强调可核查。",
+        "mode": "custom",
+        "mode_behavior": "以 narrative 作为整篇骨架，按备赛现场、真实混乱、做出系统、转折抽象、推广场景、诚实边界推进，标题写成推进剧情的判断句；在转折页与诚实边界页各设一次 pyramid 式结论闸门，先给判断再展开证据，其余页面不套用结论先行的模板。",
+        "visual_style": "custom",
+        "visual_style_behavior": "由 swiss-minimal 负责精确栅格、大留白与零装饰的平面结构，editorial 负责细规则、眉题与边注的层级；真实截图作为证据板挂在栅格上，不加阴影与渐变，色彩只标记结构与强调。",
+        "icons": "tabler-outline",
+        "color": {
+          "name": "墨蓝与琥珀",
+          "palette": {
+            "background": "#FFFFFF",
+            "secondary_bg": "#F2F5F8",
+            "primary": "#17324D",
+            "accent": "#E08A1E",
+            "secondary_accent": "#4C7FA6",
+            "body_text": "#1E2833"
+          }
+        },
+        "typography": {
+          "name": "微软雅黑 + Arial",
+          "heading": { "primary": "Microsoft YaHei", "english": "Arial", "css": "sans-serif" },
+          "body": { "primary": "Microsoft YaHei", "english": "Arial", "css": "sans-serif" },
+          "body_size": 24
+        },
+        "image_strategy": {
+          "name": "栅格化证据图",
+          "rendering": "custom",
+          "visual": "纯平面几何色块与单一线宽轮廓，主体简化为可识别的设备、文件与队列符号",
+          "mood": "克制、精确、可核查，像一份技术报告的图版",
+          "behavior": "由 minimalist-swiss 负责全部线质与留白纪律：单一均匀线宽、纯平涂色、无阴影无渐变无纹理，颜色只作为概念分区出现；画面中不出现任何文字、标签或数字。"
+        }
+      },
+      {
+        "id": "blueprint-sheet",
+        "name": "工程图纸",
+        "note": "深色蓝图底配示意线稿与标注语言，把六个要素画成一张可读的工程图。",
+        "mode": "custom",
+        "mode_behavior": "以 pyramid 作为骨架，开场即给出六个要素与场景无关这一结论，并用 SCQA 展开；narrative 只用于开头两页的备赛现场与转折，用来建立真实来源，其余页面一律结论先行、证据在下。",
+        "visual_style": "custom",
+        "visual_style_behavior": "由 blueprint 负责深底单线宽示意线稿、引线标注与图纸标题栏，data-journalism 负责多栏栅格、来源行与紧凑的数据条；真实截图以细线框图版嵌入，线稿色与强调色严格分离。",
+        "icons": "phosphor-duotone",
+        "color": {
+          "name": "深蓝图纸",
+          "palette": {
+            "background": "#0D1A28",
+            "secondary_bg": "#16283B",
+            "primary": "#7FD1E8",
+            "accent": "#FFB454",
+            "secondary_accent": "#3E6C8F",
+            "body_text": "#D7E2EC"
+          }
+        },
+        "typography": {
+          "name": "等线 + Consolas",
+          "heading": { "primary": "DengXian", "english": "Consolas", "css": "sans-serif" },
+          "body": { "primary": "DengXian", "english": "Consolas", "css": "sans-serif" },
+          "body_size": 24
+        },
+        "image_strategy": {
+          "name": "示意线稿",
+          "rendering": "custom",
+          "visual": "单一线宽的示意线稿，设备、文件与队列画成带锚点与引线的框图结构",
+          "mood": "冷静、精确、分析性强，像一张挂在墙上的系统图",
+          "behavior": "由 blueprint 负责全部线质与深度：均匀细线、直角走线、平涂无阴影，深度只来自分层线宽与等距投影；可叠加极低透明度的网格底纹，画面中不出现任何文字、标签或数字。"
+        }
+      },
+      {
+        "id": "warm-workbench",
+        "name": "暖调工作台",
+        "note": "暖纸底配衬线标题与圆角卡片，贴近学生与创客场景，突出人机协作的温度。",
+        "mode": "custom",
+        "mode_behavior": "以 instructional 作为骨架，把六个要素拆成可逐步理解的并列单元并保持平行结构；narrative 负责封面到转折页的来源故事与情绪推进，章节之间用路标式过渡交代已讲与将讲的部分。",
+        "visual_style": "custom",
+        "visual_style_behavior": "由 editorial 负责衬线标题与无衬线正文的角色对比、细规则与眉题层级，soft-rounded 负责圆角卡片、编号圆点与轻柔抬升；卡片是容器而非构图，页面仍由分栏与留白组织。",
+        "icons": "tabler-filled",
+        "color": {
+          "name": "暖纸与陶土",
+          "palette": {
+            "background": "#FAF7F2",
+            "secondary_bg": "#F0EAE0",
+            "primary": "#3A2E28",
+            "accent": "#C2542D",
+            "secondary_accent": "#6E8B74",
+            "body_text": "#33291F"
+          }
+        },
+        "typography": {
+          "name": "思源宋体 + 微软雅黑",
+          "heading": { "primary": "Noto Serif SC", "english": "Georgia", "css": "serif" },
+          "body": { "primary": "Microsoft YaHei", "english": "Arial", "css": "sans-serif" },
+          "body_size": 24
+        },
+        "image_strategy": {
+          "name": "暖光场景插画",
+          "rendering": "custom",
+          "visual": "简化的几何色块场景，主体是工作台、打印机与排队中的零件",
+          "mood": "温暖、亲切、有现场感，像一本讲创客故事的插图",
+          "behavior": "由 flat 负责造型与色块：轮廓简化为基本几何形、纯平涂色、深度只来自层叠与对比；warm-scene 负责光感与氛围：单一低角度暖光、柔和长影与轻微颗粒。两者服从同一平面主体与当前演示文稿颜色角色，画面中不出现任何文字、标签或数字。"
+        }
+      }
+    ]
+  }
+}

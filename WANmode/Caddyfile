@@ -1,0 +1,23 @@
+# XplorePrint - Caddy Reverse Proxy Configuration
+#
+# Usage:
+#   1. Replace "your-domain.com" with your actual domain or public IP
+#   2. If using a domain with DNS pointing to this machine, Caddy auto-provisions HTTPS
+#   3. If using only an IP address, use the ":443" block with "tls internal" (self-signed)
+#   4. Run: caddy run --config Caddyfile
+#
+# For domain-based HTTPS (recommended):
+#   your-domain.com {
+#       reverse_proxy localhost:5000
+#   }
+#
+# For IP-only with self-signed cert:
+:443 {
+    tls internal
+    reverse_proxy localhost:5000
+}
+
+# If you need HTTP-only for testing (no HTTPS):
+# :80 {
+#     reverse_proxy localhost:5000
+# }

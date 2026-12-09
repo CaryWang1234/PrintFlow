@@ -1,0 +1,238 @@
+{
+  "schema": "ppt-master.pptx-postflight-report.v1",
+  "status": "passed-with-warnings",
+  "output": {
+    "path": "C:\\Users\\caryw\\Desktop\\codes\\XplorePrint_open\\PrintFlow_PPT_20261207\\exports\\PrintFlow_PPT_20261209_213008.pptx",
+    "bytes": 1276796
+  },
+  "source": {
+    "svg_slide_count": 13,
+    "layout_definition_count": 0,
+    "fingerprint": {
+      "algorithm": "sha256",
+      "digest": "05f8b50a1e012671fa1993156202472bf352b0d724d18b19f13a6bcc20c8f762",
+      "file_count": 13,
+      "files": [
+        {
+          "file": "01_封面.svg",
+          "sha256": "d32e7b812f632bb6b0551db163477340cb985fcf2629d46348d3d3f827f2d442"
+        },
+        {
+          "file": "02_设备一多管理就成了问题.svg",
+          "sha256": "55d7490e1714243c88e9f8bfdc341499210387b8cdabd781ec8526da1b4baa3e"
+        },
+        {
+          "file": "03_七个问题没有一个地方能一次回答.svg",
+          "sha256": "6431df1f59ed2d30bb4cb9d5e8bbaf767ad28289da04aaf7e6f5d97d0e43a216"
+        },
+        {
+          "file": "04_PrintFlow是什么.svg",
+          "sha256": "fc6aa7f0b049473a37203905c898a37fcf8a307dd0874b587c4274a0febcac5d"
+        },
+        {
+          "file": "05_打印完成只是中间一步.svg",
+          "sha256": "6ffcede1d506b42bba277609b1dc08aaf650e2bf339df2a17d6534b7382d4d01"
+        },
+        {
+          "file": "06_AI共创的分工.svg",
+          "sha256": "324903d44ba583af4dbb6b6ba7101d32d4772b80fbb1c9a6e63de98830935ce0"
+        },
+        {
+          "file": "07_AI会出错所以验证是我的工作.svg",
+          "sha256": "3dddf0727f0068208c8d654536a51e29536eed8f5243b141d4050807db156b2c"
+        },
+        {
+          "file": "08_六个要素对照表.svg",
+          "sha256": "0a36d809f2601eb3212bc1101cdf7c250c026a7c4279a77106ed159c107d0433"
+        },
+        {
+          "file": "09_同一套模型能落到哪里.svg",
+          "sha256": "538110ebf2feda49d4f38bd2b04d10df54b8e24b2a2ccb6943e9379fd0b5502e"
+        },
+        {
+          "file": "10_和农场管家的分工.svg",
+          "sha256": "467ef775ccdc535d8b26a993c1ed6a21baf6f16725ad4e5b2d213a34ead2515f"
+        },
+        {
+          "file": "11_现在还差什么.svg",
+          "sha256": "e7d9ed6ed0ac93d61cca0a35e8b94a868a5567aa59ab7875cdd4fa7906dd0ea3"
+        },
+        {
+          "file": "12_成果与验证.svg",
+          "sha256": "85d7a5c508ffed55c17172acdee720786262f05000047f61665daa83ae7443c3"
+        },
+        {
+          "file": "13_收获与下一步.svg",
+          "sha256": "74cba4463137a9981962e0af1ca400efedee20d6c4c3c4d3e32623358e651ddb"
+        }
+      ]
+    },
+    "authoring_roundtrip": null
+  },
+  "package": {
+    "zip_integrity": "passed",
+    "corrupt_member": null,
+    "slides": 13,
+    "notes": 13,
+    "masters": 1,
+    "layouts": 1
+  },
+  "checks": {
+    "zip_integrity": "passed",
+    "slide_count": "passed",
+    "internal_relationships": "enforced-at-build",
+    "structured_package": "not-applicable",
+    "transitions": "enforced-at-build",
+    "animations": "enforced-at-build",
+    "project_svg_contract": "enforced-at-build",
+    "compatibility_normalization": "not-applicable",
+    "authoring_roundtrip": "not-applicable",
+    "quality_gate": "stale",
+    "quality_warnings": "passed",
+    "template_tokens": "passed",
+    "external_images": "passed",
+    "font_portability": "passed"
+  },
+  "quality": {
+    "status": "loaded",
+    "path": "C:\\Users\\caryw\\Desktop\\codes\\XplorePrint_open\\PrintFlow_PPT_20261207\\validation\\svg_quality_report.json",
+    "schema": "ppt-master.svg-quality-report.v1",
+    "stage": "final",
+    "source_match": "mismatch",
+    "source_fingerprint": {
+      "algorithm": "sha256",
+      "digest": "c396f68fdfc4e9a736a4bba9f908be34e856e04bc559bc0aa861986edf3ac702",
+      "file_count": 13,
+      "files": [
+        {
+          "file": "01_封面.svg",
+          "sha256": "27bff13b1a1a6360bf2b80f16159a131a056cc0154a76da9348c609b8afd33c0"
+        },
+        {
+          "file": "02_设备一多管理就成了问题.svg",
+          "sha256": "5031afb25e4c52b70017f732ef692548cdab57819361db019cf7094f403e3238"
+        },
+        {
+          "file": "03_七个问题没有一个地方能一次回答.svg",
+          "sha256": "e209f9d9686d257e239832c7cf407ba16807dd7a878ce3330156f3cccdf30b92"
+        },
+        {
+          "file": "04_PrintFlow是什么.svg",
+          "sha256": "d00a94d998b35e12fec3ccb1048228fa9e4e1de0c5dafdd816261cad3ed92cc4"
+        },
+        {
+          "file": "05_打印完成只是中间一步.svg",
+          "sha256": "8302754f2ed99d50b68e99bedba04b616a7badb1691ba1b8e073a3e54a3e6147"
+        },
+        {
+          "file": "06_AI共创的分工.svg",
+          "sha256": "71bb4c4a064042b05cd0adf94edd0f519acf88aeb186fa6001ee4777e7eecca8"
+        },
+        {
+          "file": "07_AI会出错所以验证是我的工作.svg",
+          "sha256": "23b13f3b6705b9f06f184203416e52f380865b226d5f0d5b1e649fe037508ebe"
+        },
+        {
+          "file": "08_六个要素对照表.svg",
+          "sha256": "0a36d809f2601eb3212bc1101cdf7c250c026a7c4279a77106ed159c107d0433"
+        },
+        {
+          "file": "09_同一套模型能落到哪里.svg",
+          "sha256": "756302c1a62d7dd6eba4da7ed9438972f7767277b8dc9a3bddf84a5853fa7a62"
+        },
+        {
+          "file": "10_和农场管家的分工.svg",
+          "sha256": "f4d25955e31e0126f92569b75729f4573fa8a92c33e4c444dd44f07637f08475"
+        },
+        {
+          "file": "11_现在还差什么.svg",
+          "sha256": "f580d6659c6e2e12a0aef2a33c0423711f838a75cc24f4697cdd4e284be0f86b"
+        },
+        {
+          "file": "12_成果与验证.svg",
+          "sha256": "e30b37336606452fd2b50a6fbc4cc4928f1b5c893d7234870a23aa899825a97b"
+        },
+        {
+          "file": "13_收获与下一步.svg",
+          "sha256": "1771cea3abce3a6648df0a65fab6aafaae8aa265d23967570cb1ae68f5542fbb"
+        }
+      ]
+    },
+    "summary": {
+      "total": 13,
+      "passed": 13,
+      "warnings": 0,
+      "errors": 0
+    },
+    "categories": {
+      "blocking": {
+        "count": 0,
+        "issues": []
+      },
+      "introduced": {
+        "count": 0,
+        "issues": []
+      },
+      "inherited": {
+        "count": 0,
+        "issues": []
+      },
+      "source-import": {
+        "count": 0,
+        "summary": {
+          "warning_count": 0,
+          "by_code": {}
+        }
+      }
+    }
+  },
+  "resources": {
+    "unresolved_template_tokens": [],
+    "fonts": {
+      "stacks": [
+        "Microsoft YaHei, Arial, sans-serif"
+      ],
+      "generic_only_stacks": [],
+      "unsafe_exported_faces": []
+    },
+    "images": {
+      "data_uri": 6,
+      "local": 0,
+      "external": 0,
+      "external_references": []
+    }
+  },
+  "export_policy": {
+    "project_svg_contract": "strict",
+    "dangerous_normalization_count": 0
+  },
+  "deck_motion": {
+    "transition": {
+      "effect": "fade",
+      "effect_options": {},
+      "duration": 0.4,
+      "auto_advance": null,
+      "sound": null
+    },
+    "animation": {
+      "effect": "none",
+      "effect_request": null,
+      "duration": 0.4,
+      "stagger": 0.5,
+      "trigger": "after-previous"
+    },
+    "cli_overrides": {
+      "transition": false,
+      "transition_duration": false,
+      "auto_advance": false,
+      "transition_sound": false,
+      "animation": false,
+      "animation_duration": false,
+      "animation_stagger": false,
+      "animation_trigger": false
+    },
+    "narration_timings": false
+  },
+  "backup_path": null,
+  "conversion_trace_path": null
+}

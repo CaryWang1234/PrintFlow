@@ -1,0 +1,1056 @@
+
+=== 2026-12-07T13:29:53.941Z NOTE id=40f6673092dd ===
+Project initialized: profile=default; path=C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+
+=== 2026-12-07T13:29:57.687Z PYTHON run=8a184881c5dd ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/project_manager.py", "import-sources", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "PrintFlow项目说明.docx", "PrintFlow项目说明.md", "PrintFlow项目说明.conversion_profile.json", "作品设计说明-PrintFlow.docx", "作品设计说明-PrintFlow.md", "作品设计说明-PrintFlow.conversion_profile.json", "演讲PPT大纲-PrintFlow.md"]
+stdout:
+  [OK] Imported sources into: C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207
+=== 2026-12-07T13:29:59.197Z END run=8a184881c5dd elapsed_ms=1509 output_lines=23 retained=1 omitted=22 ===
+
+=== 2026-12-07T13:30:25.902Z PYTHON run=4992a10acf7e ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/analyze_images.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207/images"]
+stdout:
+  [REPORT] Image analysis CSV: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\analysis\image_analysis.csv
+=== 2026-12-07T13:30:26.058Z END run=4992a10acf7e elapsed_ms=156 output_lines=22 retained=1 omitted=21 ===
+
+=== 2026-12-07T13:31:53.100Z PYTHON run=abb0f93f40da ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/confirm_ui/server.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--daemon"]
+stderr:
+  [21:31:53] [INFO] confirm_ui: log: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\confirm_ui\server.log
+  [21:31:56] [INFO] confirm_ui: started confirm UI in background: http://127.0.0.1:5050 (pid=26932)
+  [21:31:56] [INFO] confirm_ui: browser launch request accepted by OS: http://127.0.0.1:5050
+=== 2026-12-07T13:31:56.597Z END run=abb0f93f40da elapsed_ms=3497 output_lines=3 retained=3 omitted=0 ===
+
+=== 2026-12-07T13:32:05.315Z PYTHON run=0755e610efdc ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/confirm_ui/server.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--wait-only", "--wait-stage", "stage1"]
+stderr:
+  [21:32:05] [INFO] confirm_ui: waiting for browser confirmation stage=stage1...
+  [21:33:42] [INFO] confirm_ui: confirmation stage=stage1 received: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\confirm_ui\result.json
+  [21:33:42] [INFO] confirm_ui: [NEXT] Stage 1 is intermediate: install the selected roots (if any), author fresh Stage 2, then wait for final confirmation.
+=== 2026-12-07T13:33:42.491Z END run=0755e610efdc elapsed_ms=97176 output_lines=3 retained=3 omitted=0 ===
+
+=== 2026-12-07T13:35:55.334Z PYTHON run=5bc243eb88f0 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/confirm_ui/server.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--wait-only"]
+stderr:
+  [21:35:55] [INFO] confirm_ui: waiting for browser confirmation stage=final...
+  [21:37:44] [INFO] confirm_ui: confirmation stage=final received: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\confirm_ui\result.json
+=== 2026-12-07T13:37:44.934Z END run=5bc243eb88f0 elapsed_ms=109599 output_lines=2 retained=2 omitted=0 ===
+
+=== 2026-12-07T13:37:55.760Z PYTHON run=a62961cf00f1 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/confirm_ui/server.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--shutdown"]
+stderr:
+  [21:37:56] [INFO] confirm_ui: no confirm server running — nothing to stop
+=== 2026-12-07T13:37:56.263Z END run=a62961cf00f1 elapsed_ms=502 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-12-07T13:40:25.698Z PYTHON run=15bcdecd8a68 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/icon_sync.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "tabler-outline/printer", "tabler-outline/device-desktop", "tabler-outline/file", "tabler-outline/folder", "tabler-outline/list-check", "tabler-outline/list-details", "tabler-outline/layout-board", "tabler-outline/git-branch", "tabler-outline/git-merge", "tabler-outline/checklist", "tabler-outline/clock", "tabler-outline/package", "tabler-outline/box", "tabler-outline/user", "tabler-outline/users", "tabler-outline/school", "tabler-outline/building-factory", "tabler-outline/flask", "tabler-outline/alert-triangle", "tabler-outline/copy", "tabler-outline/versions", "tabler-outline/settings", "tabler-outline/language", "tabler-outline/arrow-right", "tabler-outline/circle-check", "tabler-outline/brain", "tabler-outline/sparkles", "tabler-outline/robot", "tabler-outline/target", "tabler-outline/clipboard-list"]
+stderr:
+  [OK] 30 icon(s) in C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\icons:
+       + tabler-outline/printer
+       + tabler-outline/device-desktop
+       + tabler-outline/file
+       + tabler-outline/folder
+       + tabler-outline/list-check
+       + tabler-outline/list-details
+       + tabler-outline/layout-board
+       + tabler-outline/git-branch
+stderr-tail:
+       + tabler-outline/sparkles
+       + tabler-outline/robot
+       + tabler-outline/target
+       + tabler-outline/clipboard-list
+=== 2026-12-07T13:40:25.803Z END run=15bcdecd8a68 elapsed_ms=105 output_lines=31 retained=13 omitted=18 ===
+
+=== 2026-12-07T13:42:45.502Z PYTHON run=fdbee2c558ac ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/project_manager.py", "validate", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [WARN]
+  [OK] Project structure is valid, with warnings.
+=== 2026-12-07T13:42:47.714Z END run=fdbee2c558ac elapsed_ms=2211 output_lines=5 retained=2 omitted=3 ===
+
+=== 2026-12-07T13:46:21.072Z PYTHON run=ad1573700d16 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/text_measure.py", "calibrate", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--outline"]
+=== 2026-12-07T13:46:21.793Z END run=ad1573700d16 elapsed_ms=721 output_lines=17 retained=0 omitted=17 ===
+
+=== 2026-12-07T13:46:28.613Z PYTHON run=c99a7dcf3c3c ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_editor/server.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--live", "--daemon"]
+stderr:
+  [21:46:30] [INFO] svg_editor: started live preview in background: http://127.0.0.1:6060 (pid=23020)
+  [21:46:30] [INFO] svg_editor: log: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\live_preview\server.log
+  [21:46:30] [INFO] svg_editor: browser launch request accepted by OS: http://127.0.0.1:6060
+=== 2026-12-07T13:46:30.747Z END run=c99a7dcf3c3c elapsed_ms=2134 output_lines=3 retained=3 omitted=0 ===
+
+=== 2026-12-07T14:01:27.471Z PYTHON run=5853457b5049 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "early", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [WARN] 02_设备一多管理就成了问题.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[30]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [WARN] 03_七个问题没有一个地方能一次回答.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[32]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 04_PrintFlow是什么.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <g id="product-home-plate"> data-pptx-bounds overlaps <g id="product-status"> data-pptx-bounds by 644.0px x 6.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[41]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [WARN] 05_打印完成只是中间一步.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): software-limit:font-size None -> '24'; text[31]:font-size '24' -> None; text[32]:font-size '24' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 5
+    [OK] Fully passed: 1 (20%)
+    [WARN] With warnings: 3 (60%)
+    [ERROR] With errors: 1 (20%)
+  Provenance categories:
+    blocking: 1          hard findings; gate also requires exit 0
+    introduced: 4        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 5 | text: 74 | images: 4 | icons: 13
+    Geometry: SVG elements 28 | native presets 0 | page-frame elements 10 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_early_report.json
+=== 2026-12-07T14:01:30.058Z END run=5853457b5049 elapsed_ms=2587 output_lines=46 retained=26 omitted=20 ===
+
+=== 2026-12-07T14:07:24.400Z PYTHON run=6330ee6371bb ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/preset_shape_svg.py", "render-batch", "--input", "-"]
+stderr:
+  Error: items[0] has unsupported fields: prst; supported fields: adjust, adjustments, fill, fill_opacity, filter_id, frame, id, name, object_kind, preset, stroke, stroke_linecap, stroke_linejoin, stroke_opacity, stroke_width
+=== 2026-12-07T14:07:24.458Z END run=6330ee6371bb elapsed_ms=58 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-12-07T14:07:28.237Z PYTHON run=4fac737c05d7 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/preset_shape_svg.py", "render-batch", "--input", "-"]
+stderr:
+  Error: items[0]: --stroke-width requires a non-none --stroke
+=== 2026-12-07T14:07:28.301Z END run=4fac737c05d7 elapsed_ms=64 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-12-07T14:07:31.750Z PYTHON run=d5380456d383 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/preset_shape_svg.py", "render-batch", "--input", "-"]
+=== 2026-12-07T14:07:31.851Z END run=d5380456d383 elapsed_ms=100 output_lines=6 retained=0 omitted=6 ===
+
+=== 2026-12-07T14:08:30.098Z PYTHON run=74c2b242ee10 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/stamp_native_fallbacks.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--write"]
+stderr:
+  Error: Input directory contains no direct SVG files: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+=== 2026-12-07T14:08:30.102Z END run=74c2b242ee10 elapsed_ms=3 output_lines=1 retained=1 omitted=0 ===
+
+=== 2026-12-07T14:08:33.502Z PYTHON run=0efd24f01461 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/stamp_native_fallbacks.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207/svg_output", "--write"]
+=== 2026-12-07T14:08:33.556Z END run=0efd24f01461 elapsed_ms=53 output_lines=14 retained=0 omitted=14 ===
+
+=== 2026-12-07T14:08:40.123Z PYTHON run=1bddc8aade8e ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [WARN] 02_设备一多管理就成了问题.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[30]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [WARN] 03_七个问题没有一个地方能一次回答.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[32]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [ERROR] 08_从专用到通用的转折.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <g id="abstraction-question"> data-pptx-bounds overlaps <g id="robot-functions"> data-pptx-bounds by 592.0px x 16.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <g id="abstraction-question"> data-pptx-bounds overlaps <g id="neutral-elements"> data-pptx-bounds by 526.0px x 16.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+     [ERROR] <text> (x=88, y=388; text='一个要制作出来的对象，以及它的名称、归属…') exceeds <g id="robot-functions"> data-pptx-bounds on the horizontal axis: content (88.0, 369.3)-(717.6, 395.7), container (88.0, 306.0)-(680.0, 602.0), overflow horizontal 6.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈23.3 px per CJK char at 22px incl. headroom; ≈25 chars fit in 592 px
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[40]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [WARN] 09_六个要素对照表.svg - Passed (with warnings)
+     viewBox: 0 0 1280 720
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[52]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 1 (7%)
+    [WARN] With warnings: 11 (84%)
+    [ERROR] With errors: 1 (7%)
+  Provenance categories:
+    blocking: 3          hard findings; gate also requires exit 0
+    introduced: 18       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 252 | images: 5 | icons: 27
+    Geometry: SVG elements 101 | native presets 8 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-07T14:08:43.211Z END run=1bddc8aade8e elapsed_ms=3087 output_lines=78 retained=28 omitted=50 ===
+
+=== 2026-12-07T14:10:21.488Z PYTHON run=258d7cb7c9be ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [WARN] 02_设备一多管理就成了问题.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[30]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [WARN] 03_七个问题没有一个地方能一次回答.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[32]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 1 (7%)
+    [WARN] With warnings: 12 (92%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 12       advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 227 | images: 5 | icons: 27
+    Geometry: SVG elements 101 | native presets 8 | page-frame elements 26 | marker uses 0
+=== 2026-12-07T14:10:24.377Z END run=258d7cb7c9be elapsed_ms=2888 output_lines=66 retained=18 omitted=48 ===
+
+=== 2026-12-07T14:10:30.859Z PYTHON run=a3af13b99b78 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/compact_svg_styles.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207/svg_output", "--inplace"]
+=== 2026-12-07T14:10:30.903Z END run=a3af13b99b78 elapsed_ms=43 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-07T14:10:34.697Z PYTHON run=0466235db899 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/stamp_native_fallbacks.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207/svg_output", "--write"]
+=== 2026-12-07T14:10:34.841Z END run=0466235db899 elapsed_ms=143 output_lines=14 retained=0 omitted=14 ===
+
+=== 2026-12-07T14:10:35.193Z PYTHON run=9c304bfff7d4 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 227 | images: 5 | icons: 27
+    Geometry: SVG elements 101 | native presets 8 | page-frame elements 26 | marker uses 0
+=== 2026-12-07T14:10:37.733Z END run=9c304bfff7d4 elapsed_ms=2539 output_lines=48 retained=14 omitted=34 ===
+
+=== 2026-12-07T14:11:56.660Z PYTHON run=b5b26c96a983 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/total_md_split.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-07T14:11:56.703Z END run=b5b26c96a983 elapsed_ms=42 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-07T14:12:00.177Z PYTHON run=680bdbcf3f58 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] 02_设备一多管理就成了问题.svg (5 icons)
+  [OK] Done!
+=== 2026-12-07T14:12:02.841Z END run=680bdbcf3f58 elapsed_ms=2663 output_lines=18 retained=2 omitted=16 ===
+
+=== 2026-12-07T14:12:07.571Z PYTHON run=cd020a6886e8 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stderr:
+  Error: default release export requires a passing final SVG quality report for the current svg_output/; found failed.
+  Run: python3 skills/ppt-master/scripts/svg_quality_checker.py "C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207" --canonical-authoring --stage final --json
+=== 2026-12-07T14:12:12.615Z END run=cd020a6886e8 elapsed_ms=5044 output_lines=2 retained=2 omitted=0 ===
+
+=== 2026-12-07T14:12:17.248Z PYTHON run=ec275562131c ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 227 | images: 5 | icons: 27
+    Geometry: SVG elements 101 | native presets 8 | page-frame elements 26 | marker uses 0
+=== 2026-12-07T14:12:21.703Z END run=ec275562131c elapsed_ms=4454 output_lines=48 retained=14 omitted=34 ===
+
+=== 2026-12-07T14:12:26.627Z PYTHON run=87647ec614ad ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stderr:
+  Error: default release export requires a passing final SVG quality report for the current svg_output/; found failed.
+  Run: python3 skills/ppt-master/scripts/svg_quality_checker.py "C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207" --canonical-authoring --stage final --json
+=== 2026-12-07T14:12:29.370Z END run=87647ec614ad elapsed_ms=2743 output_lines=2 retained=2 omitted=0 ===
+
+=== 2026-12-07T14:12:36.515Z PYTHON run=6ff974200682 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 227 | images: 5 | icons: 27
+    Geometry: SVG elements 101 | native presets 8 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-07T14:12:39.648Z END run=6ff974200682 elapsed_ms=3132 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-07T14:12:43.142Z PYTHON run=1736e52634e6 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [Done] Saved: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261207_221245.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261207_221245.pptx
+    [REPORT] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\PrintFlow_PPT_20261207_221245.report.json
+=== 2026-12-07T14:12:48.699Z END run=1736e52634e6 elapsed_ms=5556 output_lines=64 retained=4 omitted=60 ===
+
+=== 2026-12-07T14:18:03.448Z PYTHON run=26f7e12ff73f ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [WARN] 08_从专用到通用的转折.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (8 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): derivation-head:fill None -> '#5A6876'; derivation-head:font-size None -> '18'; text[13]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+     [WARN] 1 ungrouped top-level Slide-local element(s) in svg_output (<rect> #6); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 12 (92%)
+    [WARN] With warnings: 1 (7%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 2        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 225 | images: 5 | icons: 27
+    Geometry: SVG elements 102 | native presets 7 | page-frame elements 26 | marker uses 0
+=== 2026-12-07T14:18:08.144Z END run=26f7e12ff73f elapsed_ms=4696 output_lines=56 retained=17 omitted=39 ===
+
+=== 2026-12-07T14:18:19.569Z PYTHON run=b39319455c74 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/compact_svg_styles.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207/svg_output", "--inplace"]
+=== 2026-12-07T14:18:19.610Z END run=b39319455c74 elapsed_ms=40 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-07T14:18:22.777Z PYTHON run=c07668f30b8d ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/stamp_native_fallbacks.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207/svg_output", "--write"]
+=== 2026-12-07T14:18:22.836Z END run=c07668f30b8d elapsed_ms=58 output_lines=14 retained=0 omitted=14 ===
+
+=== 2026-12-07T14:18:23.808Z PYTHON run=5d1745d790c6 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 225 | images: 5 | icons: 27
+    Geometry: SVG elements 102 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-07T14:18:29.611Z END run=5d1745d790c6 elapsed_ms=5803 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-07T14:18:34.890Z PYTHON run=90529d6d6a47 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/total_md_split.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-07T14:18:34.979Z END run=90529d6d6a47 elapsed_ms=89 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-07T14:18:35.810Z PYTHON run=df8982687299 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] 02_设备一多管理就成了问题.svg (5 icons)
+  [OK] Done!
+=== 2026-12-07T14:18:42.415Z END run=df8982687299 elapsed_ms=6604 output_lines=18 retained=2 omitted=16 ===
+
+=== 2026-12-07T14:18:43.212Z PYTHON run=a5a38c450679 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 225 | images: 5 | icons: 27
+    Geometry: SVG elements 102 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-07T14:18:49.312Z END run=a5a38c450679 elapsed_ms=6100 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-07T14:18:54.493Z PYTHON run=236bec14cc49 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [Done] Saved: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261207_221901.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261207_221901.pptx
+    [REPORT] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\PrintFlow_PPT_20261207_221901.report.json
+=== 2026-12-07T14:19:09.654Z END run=236bec14cc49 elapsed_ms=15160 output_lines=64 retained=4 omitted=60 ===
+
+=== 2026-12-07T14:22:27.326Z PYTHON run=6726c7f7943c ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/total_md_split.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 12/12 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-07T14:22:27.428Z END run=6726c7f7943c elapsed_ms=101 output_lines=21 retained=3 omitted=18 ===
+
+=== 2026-12-07T14:23:18.348Z PYTHON run=b0ec457cac35 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 12
+    [OK] Fully passed: 12 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 12 | text: 206 | images: 5 | icons: 27
+    Geometry: SVG elements 92 | native presets 7 | page-frame elements 24 | marker uses 0
+=== 2026-12-07T14:23:24.967Z END run=b0ec457cac35 elapsed_ms=6619 output_lines=46 retained=14 omitted=32 ===
+
+=== 2026-12-07T14:23:35.384Z PYTHON run=e90d7ff2739a ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] 02_设备一多管理就成了问题.svg (5 icons)
+  [OK] Done!
+=== 2026-12-07T14:23:40.170Z END run=e90d7ff2739a elapsed_ms=4785 output_lines=18 retained=2 omitted=16 ===
+
+=== 2026-12-07T14:23:41.614Z PYTHON run=defffba8b060 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 12
+    [OK] Fully passed: 12 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 12 | text: 206 | images: 5 | icons: 27
+    Geometry: SVG elements 92 | native presets 7 | page-frame elements 24 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-07T14:23:47.559Z END run=defffba8b060 elapsed_ms=5944 output_lines=47 retained=15 omitted=32 ===
+
+=== 2026-12-07T14:23:51.405Z PYTHON run=6c784804e159 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [Done] Saved: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261207_222354.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=12 warning_categories=0
+    [PPTX] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261207_222354.pptx
+    [REPORT] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\PrintFlow_PPT_20261207_222354.report.json
+=== 2026-12-07T14:23:58.610Z END run=6c784804e159 elapsed_ms=7205 output_lines=61 retained=4 omitted=57 ===
+
+=== 2026-12-07T14:26:38.837Z PYTHON run=6741c1e11c04 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/stamp_native_fallbacks.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207/svg_output", "--write"]
+=== 2026-12-07T14:26:38.916Z END run=6741c1e11c04 elapsed_ms=79 output_lines=14 retained=0 omitted=14 ===
+
+=== 2026-12-07T14:27:18.440Z PYTHON run=d90ddd2e64f9 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/total_md_split.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-07T14:27:18.491Z END run=d90ddd2e64f9 elapsed_ms=51 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-07T14:27:18.832Z PYTHON run=c8ee84a0288c ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [WARN] 10_和农场管家的分工.svg - Passed (with warnings)
+     [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[38]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 12 (92%)
+    [WARN] With warnings: 1 (7%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 1        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 226 | images: 5 | icons: 27
+    Geometry: SVG elements 101 | native presets 7 | page-frame elements 26 | marker uses 0
+=== 2026-12-07T14:27:22.786Z END run=c8ee84a0288c elapsed_ms=3954 output_lines=55 retained=16 omitted=39 ===
+
+=== 2026-12-07T14:27:29.629Z PYTHON run=fe9ed1ed3b91 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/compact_svg_styles.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207/svg_output", "--inplace"]
+=== 2026-12-07T14:27:29.651Z END run=fe9ed1ed3b91 elapsed_ms=21 output_lines=1 retained=0 omitted=1 ===
+
+=== 2026-12-07T14:27:30.480Z PYTHON run=a5337ee63f00 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/stamp_native_fallbacks.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207/svg_output", "--write"]
+=== 2026-12-07T14:27:30.510Z END run=a5337ee63f00 elapsed_ms=30 output_lines=14 retained=0 omitted=14 ===
+
+=== 2026-12-07T14:27:30.824Z PYTHON run=94bfa43f5949 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 226 | images: 5 | icons: 27
+    Geometry: SVG elements 101 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-07T14:27:33.255Z END run=94bfa43f5949 elapsed_ms=2430 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-07T14:27:36.876Z PYTHON run=b744e3f37975 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] 02_设备一多管理就成了问题.svg (5 icons)
+  [OK] Done!
+=== 2026-12-07T14:27:39.505Z END run=b744e3f37975 elapsed_ms=2628 output_lines=18 retained=2 omitted=16 ===
+
+=== 2026-12-07T14:27:40.045Z PYTHON run=f8b92a033afc ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 226 | images: 5 | icons: 27
+    Geometry: SVG elements 101 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-07T14:27:42.926Z END run=f8b92a033afc elapsed_ms=2881 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-07T14:27:43.414Z PYTHON run=c450a9b34aeb ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [Done] Saved: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261207_222745.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261207_222745.pptx
+    [REPORT] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\PrintFlow_PPT_20261207_222745.report.json
+=== 2026-12-07T14:27:48.845Z END run=c450a9b34aeb elapsed_ms=5431 output_lines=64 retained=4 omitted=60 ===
+
+=== 2026-12-08T11:04:58.838Z PYTHON run=3bbc4d870f70 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+=== 2026-12-08T11:05:02.380Z END run=3bbc4d870f70 elapsed_ms=3541 output_lines=48 retained=14 omitted=34 ===
+
+=== 2026-12-08T11:05:27.602Z PYTHON run=f63e672aea93 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/total_md_split.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-08T11:05:27.639Z END run=f63e672aea93 elapsed_ms=37 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-08T11:05:27.959Z PYTHON run=52edc15eab89 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] 02_设备一多管理就成了问题.svg (5 icons)
+  [OK] Done!
+=== 2026-12-08T11:05:30.063Z END run=52edc15eab89 elapsed_ms=2103 output_lines=17 retained=2 omitted=15 ===
+
+=== 2026-12-08T11:05:30.427Z PYTHON run=f586281ba7f7 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-08T11:05:32.763Z END run=f586281ba7f7 elapsed_ms=2335 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-08T11:05:37.468Z PYTHON run=6a53b7a71c32 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [Done] Saved: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261208_190539.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261208_190539.pptx
+    [REPORT] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\PrintFlow_PPT_20261208_190539.report.json
+=== 2026-12-08T11:05:42.135Z END run=6a53b7a71c32 elapsed_ms=4667 output_lines=62 retained=4 omitted=58 ===
+
+=== 2026-12-08T14:29:21.335Z PYTHON run=f6dfebcf4c1e ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+=== 2026-12-08T14:29:25.287Z END run=f6dfebcf4c1e elapsed_ms=3951 output_lines=48 retained=14 omitted=34 ===
+
+=== 2026-12-08T14:29:31.420Z PYTHON run=c60a7b947128 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/total_md_split.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-08T14:29:31.469Z END run=c60a7b947128 elapsed_ms=49 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-08T14:29:31.971Z PYTHON run=15ee91b30176 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] 02_设备一多管理就成了问题.svg (5 icons)
+  [OK] Done!
+=== 2026-12-08T14:29:35.635Z END run=15ee91b30176 elapsed_ms=3663 output_lines=17 retained=2 omitted=15 ===
+
+=== 2026-12-08T14:29:36.163Z PYTHON run=40ab7209b354 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-08T14:29:39.873Z END run=40ab7209b354 elapsed_ms=3709 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-08T14:29:40.490Z PYTHON run=6fdf3e0020b9 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [Done] Saved: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261208_222943.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261208_222943.pptx
+    [REPORT] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\PrintFlow_PPT_20261208_222943.report.json
+=== 2026-12-08T14:29:46.741Z END run=6fdf3e0020b9 elapsed_ms=6251 output_lines=62 retained=4 omitted=58 ===
+
+=== 2026-12-09T13:17:33.257Z PYTHON run=46bf597aa6a7 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+=== 2026-12-09T13:17:43.880Z END run=46bf597aa6a7 elapsed_ms=10622 output_lines=48 retained=14 omitted=34 ===
+
+=== 2026-12-09T13:17:55.468Z PYTHON run=e2034982469e ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/total_md_split.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-09T13:17:55.529Z END run=e2034982469e elapsed_ms=60 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-09T13:17:56.082Z PYTHON run=bb2ad68aaf59 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] 02_设备一多管理就成了问题.svg (5 icons)
+  [OK] Done!
+=== 2026-12-09T13:18:00.355Z END run=bb2ad68aaf59 elapsed_ms=4272 output_lines=17 retained=2 omitted=15 ===
+
+=== 2026-12-09T13:18:00.889Z PYTHON run=714117c586a5 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-09T13:18:04.829Z END run=714117c586a5 elapsed_ms=3939 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-09T13:18:05.622Z PYTHON run=8add0af8368a ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [Done] Saved: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261209_211809.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261209_211809.pptx
+    [REPORT] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\PrintFlow_PPT_20261209_211809.report.json
+=== 2026-12-09T13:18:14.457Z END run=8add0af8368a elapsed_ms=8835 output_lines=62 retained=4 omitted=58 ===
+
+=== 2026-12-09T13:21:35.149Z PYTHON run=462c5556f3eb ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+=== 2026-12-09T13:21:39.138Z END run=462c5556f3eb elapsed_ms=3989 output_lines=48 retained=14 omitted=34 ===
+
+=== 2026-12-09T13:21:50.224Z PYTHON run=ad131cf56fa0 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/total_md_split.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] SVG files and notes have one-to-one correspondence
+  [Done] Successfully generated 13/13 file(s)
+  [Done] Notes splitting complete
+=== 2026-12-09T13:21:50.315Z END run=ad131cf56fa0 elapsed_ms=90 output_lines=22 retained=3 omitted=19 ===
+
+=== 2026-12-09T13:21:51.039Z PYTHON run=3ef879f29b6f ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [OK] 02_设备一多管理就成了问题.svg (5 icons)
+  [OK] Done!
+=== 2026-12-09T13:21:55.044Z END run=3ef879f29b6f elapsed_ms=4004 output_lines=17 retained=2 omitted=15 ===
+
+=== 2026-12-09T13:21:56.016Z PYTHON run=d29167f20d37 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-09T13:22:01.356Z END run=d29167f20d37 elapsed_ms=5339 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-09T13:22:01.969Z PYTHON run=f38cd4f876e1 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [Done] Saved: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261209_212204.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261209_212204.pptx
+    [REPORT] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\PrintFlow_PPT_20261209_212204.report.json
+=== 2026-12-09T13:22:06.802Z END run=f38cd4f876e1 elapsed_ms=4832 output_lines=62 retained=4 omitted=58 ===
+
+=== 2026-12-09T13:28:49.404Z PYTHON run=a8d528ada8f2 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--quiet"]
+stdout:
+  [OK] 02_设备一多管理就成了问题.svg (5 icons)
+=== 2026-12-09T13:28:51.733Z END run=a8d528ada8f2 elapsed_ms=2328 output_lines=5 retained=1 omitted=4 ===
+
+=== 2026-12-09T13:28:52.803Z PYTHON run=2a0debcba0af ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/stamp_native_fallbacks.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207/svg_output", "--write"]
+=== 2026-12-09T13:28:52.849Z END run=2a0debcba0af elapsed_ms=46 output_lines=14 retained=0 omitted=14 ===
+
+=== 2026-12-09T13:29:05.656Z PYTHON run=3959fefe2027 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [ERROR] 04_PrintFlow是什么.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=88, y=290; text='这是一套网页系统，连上打印机后，所有设备…') exceeds <g id="product-judgment"> data-pptx-bounds on the horizontal axis: content (88.0, 264.5)-(596.8, 344.5), container (88.0, 258.0)-(540.0, 390.0), overflow horizontal 12.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈31.8 px per CJK char at 30px incl. headroom; ≈14 chars fit in 452 px
+  [OK] 05_打印完成只是中间一步.svg - Passed
+     viewBox: 0 0 1280 720
+  [OK] 06_AI共创的分工.svg - Passed
+     viewBox: 0 0 1280 720
+  [ERROR] 07_AI会出错所以验证是我的工作.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=132, y=380; text='开源库没有我需要的数据，继续问 AI 也…') exceeds <g id="incident-list"> data-pptx-bounds on the horizontal axis: content (132.0, 359.6)-(681.7, 388.4), container (88.0, 182.0)-(566.0, 458.0), overflow horizontal 24.2%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈25.0 px per mixed char at 24px incl. headroom; ≈19 chars fit in 478 px
+  [OK] 08_六个要素对照表.svg - Passed
+     viewBox: 0 0 1280 720
+  [OK] 09_同一套模型能落到哪里.svg - Passed
+     viewBox: 0 0 1280 720
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 11 (84%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 2 (15%)
+  Provenance categories:
+    blocking: 2          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-09T13:29:09.873Z END run=3959fefe2027 elapsed_ms=4217 output_lines=59 retained=29 omitted=30 ===
+
+=== 2026-12-09T13:29:42.328Z PYTHON run=db17d2ca2317 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/finalize_svg.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--quiet"]
+stdout:
+  [OK] 02_设备一多管理就成了问题.svg (5 icons)
+=== 2026-12-09T13:29:45.364Z END run=db17d2ca2317 elapsed_ms=3036 output_lines=5 retained=1 omitted=4 ===
+
+=== 2026-12-09T13:29:46.541Z PYTHON run=4f66ce6afa48 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/stamp_native_fallbacks.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207/svg_output", "--write"]
+=== 2026-12-09T13:29:46.567Z END run=4f66ce6afa48 elapsed_ms=26 output_lines=14 retained=0 omitted=14 ===
+
+=== 2026-12-09T13:29:46.982Z PYTHON run=bf3ba04a4bef ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [ERROR] 04_PrintFlow是什么.svg - Failed
+     viewBox: 0 0 1280 720
+     [ERROR] <text> (x=88, y=290; text='这是一套网页系统，连上打印机后，所有设备…') exceeds <g id="product-judgment"> data-pptx-bounds on the horizontal axis: content (88.0, 264.5)-(596.8, 344.5), container (88.0, 258.0)-(540.0, 390.0), overflow horizontal 12.6%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈31.8 px per CJK char at 30px incl. headroom; ≈14 chars fit in 452 px
+  [OK] 05_打印完成只是中间一步.svg - Passed
+     viewBox: 0 0 1280 720
+  [OK] 06_AI共创的分工.svg - Passed
+     viewBox: 0 0 1280 720
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 12 (92%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 1 (7%)
+  Provenance categories:
+    blocking: 1          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-09T13:29:49.447Z END run=bf3ba04a4bef elapsed_ms=2464 output_lines=58 retained=22 omitted=36 ===
+
+=== 2026-12-09T13:29:57.809Z PYTHON run=74e4a43c2c8d ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-09T13:30:00.485Z END run=74e4a43c2c8d elapsed_ms=2676 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-09T13:30:04.538Z PYTHON run=99492d962e19 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "-s", "final"]
+stdout:
+  [Done] Saved: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261209_213008.pptx
+    [POSTFLIGHT] status=passed-with-warnings quality_gate=stale slides=13 warning_categories=1
+    [POSTFLIGHT][WARNING] quality_gate=stale
+    [PPTX] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261209_213008.pptx
+    [REPORT] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\PrintFlow_PPT_20261209_213008.report.json
+=== 2026-12-09T13:30:14.575Z END run=99492d962e19 elapsed_ms=10036 output_lines=48 retained=5 omitted=43 ===
+
+=== 2026-12-09T13:30:20.698Z PYTHON run=641cb66c5009 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-09T13:30:23.676Z END run=641cb66c5009 elapsed_ms=2977 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-09T13:30:24.442Z PYTHON run=831c3254c5ba ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [Done] Saved: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261209_213026.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261209_213026.pptx
+    [REPORT] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\PrintFlow_PPT_20261209_213026.report.json
+=== 2026-12-09T13:30:29.426Z END run=831c3254c5ba elapsed_ms=4983 output_lines=62 retained=4 omitted=58 ===
+
+=== 2026-12-09T13:33:58.537Z PYTHON run=f4afa9087ecb ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_quality_checker.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207", "--canonical-authoring", "--stage", "final", "--json"]
+stdout:
+  [OK] 01_封面.svg - Passed
+  [SUMMARY] Check Summary
+  Total files: 13
+    [OK] Fully passed: 13 (100%)
+    [WARN] With warnings: 0 (0%)
+    [ERROR] With errors: 0 (0%)
+  Provenance categories:
+    blocking: 0          hard findings; gate also requires exit 0
+    introduced: 0        advisory; new or changed
+    inherited: 0         informational; prototype-identical
+    source-import: 0     informational; source-conversion loss
+  [CARRIERS] Actual-use receipt (informational; not a quota)
+    Pages: 13 | text: 232 | images: 6 | icons: 24
+    Geometry: SVG elements 99 | native presets 7 | page-frame elements 26 | marker uses 0
+  [REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json
+=== 2026-12-09T13:34:03.691Z END run=f4afa9087ecb elapsed_ms=5153 output_lines=49 retained=15 omitted=34 ===
+
+=== 2026-12-09T13:34:10.225Z PYTHON run=7787dcbeea12 ===
+cwd: C:\Users\caryw\Desktop\codes\XplorePrint
+argv: ["C:\\Users\\caryw\\AppData\\Local\\Programs\\Python\\Python314\\python.exe", "C:/Users/caryw/.qoder-cn/skills/ppt-master/scripts/svg_to_pptx.py", "C:/Users/caryw/Desktop/codes/XplorePrint_open/PrintFlow_PPT_20261207"]
+stdout:
+  [Done] Saved: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261209_213414.pptx
+    [POSTFLIGHT] status=passed quality_gate=passed slides=13 warning_categories=0
+    [PPTX] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\exports\PrintFlow_PPT_20261209_213414.pptx
+    [REPORT] C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\PrintFlow_PPT_20261209_213414.report.json
+=== 2026-12-09T13:34:16.929Z END run=7787dcbeea12 elapsed_ms=6703 output_lines=62 retained=4 omitted=58 ===

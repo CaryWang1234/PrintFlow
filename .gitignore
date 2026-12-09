@@ -1,0 +1,27 @@
+__pycache__/
+*.pyc
+/.qoder/
+/.slate/
+/screenshots/
+/g3d-client/node_modules/
+
+# 本地配置（含打印机访问码/序列号、TBA Key）
+/config.json
+
+# 运行时数据
+/data/logs/
+/data/storage/
+/data/parts_files/
+/data/knowledge_base/
+/data/g3d/
+/data/users.json
+/data/history.json
+/data/filaments.json
+/data/bambu_presets.json
+/data/projects.json
+/data/robots.json
+/data/transactions.json
+/data/theme_preferences.json
+/data/wan_mode
+/data/queue_files/*
+!/data/queue_files/.gitkeep

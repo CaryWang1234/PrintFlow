@@ -1,0 +1,100 @@
+
+[SCAN] Checking 13 SVG file(s)...
+
+[OK] 01_封面.svg - Passed
+   viewBox: 0 0 1280 720
+
+[WARN] 02_设备一多管理就成了问题.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[30]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+
+[WARN] 03_七个问题没有一个地方能一次回答.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[32]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+
+[WARN] 04_PrintFlow是什么.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[41]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+
+[WARN] 05_打印完成只是中间一步.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (9 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): software-limit:font-size None -> '24'; text[31]:font-size '24' -> None; text[32]:font-size '24' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+
+[WARN] 06_AI共创的分工.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[39]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+
+[WARN] 07_AI会出错所以验证是我的工作.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[44]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+   [WARN] <text> (x=132, y=292; text='AI 修改文件时把 UTF-8 中文变成…') exceeds <g id="incident-list"> data-pptx-bounds on the horizontal axis: content (132.0, 271.6)-(564.3, 300.4), container (88.0, 182.0)-(560.0, 458.0), overflow horizontal 0.9%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈22.8 px per mixed char at 24px incl. headroom; ≈20 chars fit in 472 px
+
+[ERROR] 08_从专用到通用的转折.svg - Failed
+   viewBox: 0 0 1280 720
+   [ERROR] <g id="abstraction-question"> data-pptx-bounds overlaps <g id="robot-functions"> data-pptx-bounds by 592.0px x 16.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+   [ERROR] <g id="abstraction-question"> data-pptx-bounds overlaps <g id="neutral-elements"> data-pptx-bounds by 526.0px x 16.0px; keep ordinary direct-root module zones disjoint beyond the 1px tolerance
+   [ERROR] <text> (x=88, y=388; text='一个要制作出来的对象，以及它的名称、归属…') exceeds <g id="robot-functions"> data-pptx-bounds on the horizontal axis: content (88.0, 369.3)-(717.6, 395.7), container (88.0, 306.0)-(680.0, 602.0), overflow horizontal 6.4%, vertical 0.0% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text; ≈23.3 px per CJK char at 22px incl. headroom; ≈25 chars fit in 592 px
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[40]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+
+[WARN] 09_六个要素对照表.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[52]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+   [WARN] <text> (x=88, y=214; text='同一套要素，换掉术语就能对应到完全不同的…') exceeds <g id="table-lead"> data-pptx-bounds on the vertical axis: content (88.0, 188.5)-(819.4, 224.5), container (88.0, 190.0)-(1216.0, 226.0), overflow horizontal 0.0%, vertical 4.2% (error above 5%); expand the root module bounds into available non-overlapping space; otherwise reflow the text
+
+[WARN] 10_同一套模型能落到哪里.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[54]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+   [WARN] Detected 7 paragraph-like line run(s) split across sibling <text> elements (<g id="page-header"> x=88.0, y=126.0..176.0, 2 lines; <g id="scenario-school"> x=104.0, y=394.0..420.0, 2 lines; <g id="scenario-school"> x=104.0, y=490.0..568.0, 4 lines; +4 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+
+[WARN] 11_现在还差什么.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[39]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+   [WARN] Detected 3 paragraph-like line run(s) split across sibling <text> elements (<g id="todo-terminology"> x=104.0, y=452.0..504.0, 3 lines; <g id="todo-accounts"> x=488.0, y=452.0..504.0, 3 lines; <g id="todo-priority"> x=872.0, y=452.0..504.0, 3 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+
+[WARN] 12_成果与验证.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[37]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+   [WARN] Detected 1 paragraph-like line run(s) split across sibling <text> elements (<g id="trial-status"> x=624.0, y=312.0..342.0, 2 lines). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+
+[WARN] 13_收获与下一步.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (6 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): page-footer:fill None -> '#5A6876'; page-footer:font-size None -> '16'; text[37]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+   [WARN] Detected 4 paragraph-like line run(s) split across sibling <text> elements (<g id="page-header"> x=88.0, y=126.0..226.0, 3 lines; <g id="next-step-1"> x=108.0, y=446.0..478.0, 2 lines; <g id="next-step-2"> x=496.0, y=446.0..478.0, 2 lines; +1 more). If each run is one prose paragraph, combine it into one <text>: keep its first line as direct text and use direct <tspan> children with the parent x and positive relative dy values for later lines. An all-<tspan> form may start with dy="0". Keep semantically independent text frames separate.
+
+================================================================================
+[SUMMARY] Check Summary
+================================================================================
+
+Total files: 13
+  [OK] Fully passed: 1 (7%)
+  [WARN] With warnings: 11 (84%)
+  [ERROR] With errors: 1 (7%)
+
+Provenance categories:
+  blocking: 3          hard findings; gate also requires exit 0
+  introduced: 18       advisory; new or changed
+  inherited: 0         informational; prototype-identical
+  source-import: 0     informational; source-conversion loss
+
+[CARRIERS] Actual-use receipt (informational; not a quota)
+  Pages: 13 | text: 252 | images: 5 | icons: 27
+  Geometry: SVG elements 101 | native presets 8 | page-frame elements 26 | marker uses 0
+  Effects: inline emphasis 12 (pages 12) | gradients 0 (pages 0) | filters 0 (pages 0) | text effects 0 (pages 0)
+  Native objects: charts 0 | tables 1 | formulas 0
+  Presets: chevron x5, rightArrow x3
+  Relationship pages: 13 (§IX names order / link / parent / membership) | pages carrying a preset or connector: 3
+  Largest image-frame share on image pages: 17.2%–25.6%
+
+Issue categories:
+  Other: 3
+
+[OK] spec_lock anchor comparison: no additional contextual colors/fonts or out-of-band font sizes
+
+[TIP] Common fixes:
+  1. XML well-formedness: write typography as raw Unicode (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; — never use HTML named entities like &nbsp; &mdash; &copy;
+  2. viewBox issues: root viewBox is the canvas authority (see references/canvas-formats.md)
+  3. Paint recommendation: generated SVG prefers uppercase #RRGGBB plus channel-specific opacity; compatible alternatives remain non-blocking
+  4. foreignObject: Use <text> + <tspan> for manual line breaks
+  5. Font issues: use PPT-safe exported typefaces (e.g. Arial / Consolas, with the CJK face of the deck language)
+
+[REPORT] JSON quality report exported: C:\Users\caryw\Desktop\codes\XplorePrint_open\PrintFlow_PPT_20261207\validation\svg_quality_report.json

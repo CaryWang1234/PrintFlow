@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="page-background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  <rect id="baseline-rule" data-pptx-role="decoration" x="64" y="48" width="2" height="624" fill="#17324D" />
+
+  <g id="page-header" data-pptx-bounds="88 58 1128 96">
+    <text x="88" y="76" font-size="18" fill="#5A6876"><tspan fill="#17324D" font-weight="700">10</tspan> / 与现有方案的关系</text>
+    <text x="88" y="126" font-size="42" font-weight="700" fill="#17324D">农场管家管机器，我补的是零件这一层</text>
+    <rect x="88" y="150" width="1128" height="1" fill="#D9E0E7" />
+  </g>
+
+  <g id="positioning-lead" data-pptx-bounds="88 184 1128 82">
+    <text x="88" y="212" font-size="30" fill="#1E2833">机器状态和队列，官方农场管家已经做了，我也在做这些。<tspan x="88" dy="40">我另外补的是零件这一层：谁负责、版本对不对、装上了没有。</tspan></text>
+  </g>
+
+  <g id="layer-comparison" data-pptx-bounds="88 282 1128 348" data-pptx-replace-with="table" data-pptx-fallback-sha256="d63b6716abe0bdf2d8a02b9b8a6e91c56445ad8bbfa72e29dc6e90c9f2ab3095">
+    <metadata type="application/json">
+      {
+        "schema": "ppt-master.semantic-table.v2",
+        "name": "layer-comparison",
+        "x": 88,
+        "y": 282,
+        "width": 1128,
+        "height": 348,
+        "strict_grid": true,
+        "header_rows": 1,
+        "column_widths": [200, 420, 508],
+        "row_heights": [40, 77, 77, 77, 77],
+        "defaults": {
+          "cell": {
+            "borders": {
+              "left": {"style": "none"},
+              "right": {"style": "none"},
+              "top": {"style": "none"},
+              "bottom": {"style": "solid", "color": "#D9E0E7", "width": 1}
+            }
+          }
+        },
+        "style": {
+          "font_family": "Microsoft YaHei",
+          "font_size": 22,
+          "header_font_size": 22,
+          "header_fill": "#F2F5F8",
+          "header_text": "#5A6876",
+          "body_fill": "#FFFFFF",
+          "body_text": "#1E2833",
+          "band_row": false,
+          "padding": {"left": 12, "right": 12, "top": 6, "bottom": 6},
+          "valign": "middle"
+        },
+        "columns": [
+          {"text": "维度", "align": "l", "bold": true, "borders": {"left": {"style": "none"}, "right": {"style": "none"}, "top": {"style": "none"}, "bottom": {"style": "solid", "color": "#17324D", "width": 2}}},
+          {"text": "拓竹农场管家", "align": "l", "bold": true, "borders": {"left": {"style": "none"}, "right": {"style": "none"}, "top": {"style": "none"}, "bottom": {"style": "solid", "color": "#17324D", "width": 2}}},
+          {"text": "PrintFlow", "align": "l", "bold": true, "borders": {"left": {"style": "none"}, "right": {"style": "none"}, "top": {"style": "none"}, "bottom": {"style": "solid", "color": "#17324D", "width": 2}}}
+        ],
+        "rows": [
+          [
+            {"text": "管的东西", "bold": true, "color": "#17324D"},
+            {"text": "打印机"},
+            {"text": "打印机，加上每台机器上在做的零件"}
+          ],
+          [
+            {"text": "回答的问题", "bold": true, "color": "#17324D"},
+            {"text": "机器在不在跑，任务发下去了没"},
+            {"text": "这个零件做完没、谁负责、装上没"}
+          ],
+          [
+            {"text": "改得动吗", "bold": true, "color": "#17324D"},
+            {"text": "闭源，新需求要等官方开发"},
+            {"text": "开源，字段和流程可以自己改"}
+          ],
+          [
+            {"text": "跑在哪", "bold": true, "color": "#17324D"},
+            {"text": "本地服务器 + Windows 客户端"},
+            {"text": "浏览器访问，手机也能看"}
+          ]
+        ]
+      }
+    </metadata>
+
+    <rect x="88" y="282" width="1128" height="40" fill="#F2F5F8" />
+    <rect x="88" y="320" width="1128" height="2" fill="#17324D" />
+    <rect x="88" y="398" width="1128" height="1" fill="#D9E0E7" />
+    <rect x="88" y="475" width="1128" height="1" fill="#D9E0E7" />
+    <rect x="88" y="552" width="1128" height="1" fill="#D9E0E7" />
+    <rect x="88" y="629" width="1128" height="1" fill="#D9E0E7" />
+
+    <g font-size="22" font-weight="700" fill="#5A6876">
+      <text x="100" y="310">维度</text>
+      <text x="300" y="310">拓竹农场管家</text>
+      <text x="720" y="310">PrintFlow</text>
+    </g>
+
+    <g font-size="22" fill="#1E2833">
+      <text x="100" y="368" font-weight="700" fill="#17324D">管的东西</text>
+      <text x="300" y="368">打印机</text>
+      <text x="720" y="368">打印机，加上每台机器上在做的零件</text>
+
+      <text x="100" y="445" font-weight="700" fill="#17324D">回答的问题</text>
+      <text x="300" y="445">机器在不在跑，任务发下去了没</text>
+      <text x="720" y="445">这个零件做完没、谁负责、装上没</text>
+
+      <text x="100" y="522" font-weight="700" fill="#17324D">改得动吗</text>
+      <text x="300" y="522">闭源，新需求要等官方开发</text>
+      <text x="720" y="522">开源，字段和流程可以自己改</text>
+
+      <text x="100" y="599" font-weight="700" fill="#17324D">跑在哪</text>
+      <text x="300" y="599">本地服务器 + Windows 客户端</text>
+      <text x="720" y="599">浏览器访问，手机也能看</text>
+    </g>
+  </g>
+
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="88 660 1128 24" fill="#5A6876" font-size="16">
+    <text x="88" y="676">PrintFlow</text>
+    <text x="1216" y="676" text-anchor="end">10 / 13</text>
+  </g>
+</svg>

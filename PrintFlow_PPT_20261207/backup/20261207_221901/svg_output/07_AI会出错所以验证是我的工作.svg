@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="page-background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  <rect id="baseline-rule" data-pptx-role="decoration" x="64" y="48" width="2" height="624" fill="#17324D" />
+
+  <g id="page-header" data-pptx-bounds="88 58 1128 96">
+    <text x="88" y="76" font-size="18" fill="#5A6876"><tspan fill="#17324D" font-weight="700">07</tspan> / 我与 AI 的分工</text>
+    <text x="88" y="126" font-size="42" font-weight="700" fill="#17324D">AI 的修改也会带来新问题，所以要回到程序本身</text>
+    <rect x="88" y="150" width="1128" height="1" fill="#D9E0E7" />
+  </g>
+
+  <g id="incident-list" data-pptx-bounds="88 182 478 276">
+    <text x="88" y="204" font-size="18" font-weight="700" fill="#E08A1E">01</text>
+    <text x="132" y="204" font-size="24" font-weight="700" fill="#17324D">任务执行到一半中断</text>
+    <text x="132" y="236" font-size="22" fill="#1E2833">只能重新启动后继续</text>
+    <rect x="88" y="258" width="472" height="1" fill="#D9E0E7" />
+    <text x="88" y="292" font-size="18" font-weight="700" fill="#E08A1E">02</text>
+    <text x="132" y="292" font-size="24" font-weight="700" fill="#17324D">AI 修改文件时把 UTF-8 中文变成乱码</text>
+    <text x="132" y="324" font-size="22" fill="#1E2833">我根据原来的程序和上下文逐步恢复</text>
+    <rect x="88" y="346" width="472" height="1" fill="#D9E0E7" />
+    <text x="88" y="380" font-size="18" font-weight="700" fill="#E08A1E">03</text>
+    <text x="132" y="380" font-size="24" font-weight="700" fill="#17324D">开源库取不到部分需要的数据</text>
+    <text x="132" y="412" font-size="22" fill="#1E2833">继续问 AI 也没用，我只好自己查资料、<tspan x="132" dy="30">给厂商发邮件</tspan></text>
+  </g>
+
+  <g id="ai-record-plate" data-pptx-bounds="600 182 616 330">
+    <svg id="record-viewport" x="600" y="182" width="616" height="283" viewBox="0.10416667 0.11904762 0.64583333 0.56547619" preserveAspectRatio="none" overflow="hidden">
+      <image x="0" y="0" width="1" height="1" preserveAspectRatio="none" href="../images/image_005.jpeg" />
+    </svg>
+    <text x="600" y="492" font-size="18" fill="#5A6876">AI 辅助开发记录：工具调用痕迹与「由 AI 生成」标记</text>
+  </g>
+
+  <g id="verification-flow" data-pptx-bounds="88 524 1128 110">
+    <text x="88" y="548" font-size="24" font-weight="700" fill="#17324D">我形成的验证流程</text>
+    <g id="flow-step-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="88 566 240 64" data-pptx-shape-name="flow-step-1" fill="#F2F5F8" stroke="#D9E0E7" stroke-width="1">
+      <path d="M 88 566 L 296 566 L 328 598 L 296 630 L 88 630 L 120 598 Z" />
+    </g>
+    <text x="208" y="606" font-size="22" fill="#1E2833" text-anchor="middle">检查方案</text>
+    <g id="flow-step-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="310 566 240 64" data-pptx-shape-name="flow-step-2" fill="#F2F5F8" stroke="#D9E0E7" stroke-width="1">
+      <path d="M 310 566 L 518 566 L 550 598 L 518 630 L 310 630 L 342 598 Z" />
+    </g>
+    <text x="430" y="606" font-size="22" fill="#1E2833" text-anchor="middle">运行程序</text>
+    <g id="flow-step-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="532 566 240 64" data-pptx-shape-name="flow-step-3" fill="#F2F5F8" stroke="#D9E0E7" stroke-width="1">
+      <path d="M 532 566 L 740 566 L 772 598 L 740 630 L 532 630 L 564 598 Z" />
+    </g>
+    <text x="652" y="606" font-size="22" fill="#1E2833" text-anchor="middle">核对功能</text>
+    <g id="flow-step-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="754 566 240 64" data-pptx-shape-name="flow-step-4" fill="#F2F5F8" stroke="#D9E0E7" stroke-width="1">
+      <path d="M 754 566 L 962 566 L 994 598 L 962 630 L 754 630 L 786 598 Z" />
+    </g>
+    <text x="874" y="606" font-size="22" fill="#1E2833" text-anchor="middle">真机验证</text>
+    <g id="flow-step-5" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="976 566 240 64" data-pptx-shape-name="flow-step-5" fill="#F2F5F8" stroke="#D9E0E7" stroke-width="1">
+      <path d="M 976 566 L 1184 566 L 1216 598 L 1184 630 L 976 630 L 1008 598 Z" />
+    </g>
+    <text x="1096" y="606" font-size="22" fill="#1E2833" text-anchor="middle">修改再测</text>
+  </g>
+
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="88 660 1128 24" fill="#5A6876" font-size="16">
+    <text x="88" y="676">PrintFlow</text>
+    <text x="1216" y="676" text-anchor="end">07 / 13</text>
+  </g>
+</svg>

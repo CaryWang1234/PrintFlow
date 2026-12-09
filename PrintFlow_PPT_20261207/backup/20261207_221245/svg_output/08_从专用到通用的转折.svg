@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="page-background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  <rect id="baseline-rule" data-pptx-role="decoration" x="64" y="48" width="2" height="624" fill="#17324D" />
+
+  <g id="page-header" data-pptx-bounds="88 58 1128 146">
+    <text x="88" y="76" font-size="18" fill="#5A6876"><tspan fill="#17324D" font-weight="700">08</tspan> / 从专用到通用</text>
+    <text x="88" y="126" font-size="42" font-weight="700" fill="#17324D">把「机器人」两个字去掉以后，<tspan x="88" dy="50">剩下的是六个与场景无关的要素</tspan></text>
+    <rect x="88" y="200" width="1128" height="1" fill="#D9E0E7" />
+  </g>
+
+  <g id="abstraction-question" data-pptx-bounds="88 234 1128 74">
+    <text x="88" y="260" font-size="30" fill="#1E2833">我把所有带「机器人」两个字的功能列出来，<tspan x="88" dy="36">然后问自己：它到底在管什么</tspan></text>
+  </g>
+
+  <g id="robot-functions" data-pptx-bounds="88 310 592 292">
+    <text x="88" y="326" font-size="18" fill="#5A6876">带「机器人」字样的功能</text>
+    <text x="88" y="356" font-size="24" font-weight="700" fill="#17324D">「机器人零件」</text>
+    <text x="88" y="388" font-size="22" fill="#1E2833">一个要制作出来的对象，以及名称、归属和进度</text>
+    <text x="88" y="422" font-size="24" font-weight="700" fill="#17324D">「子系统」</text>
+    <text x="88" y="454" font-size="22" fill="#1E2833">对象所属的项目</text>
+    <text x="88" y="488" font-size="24" font-weight="700" fill="#17324D">「队员」</text>
+    <text x="88" y="520" font-size="22" fill="#1E2833">谁负责</text>
+    <text x="88" y="554" font-size="24" font-weight="700" fill="#17324D">「待打印、打印中、已完成、已装机」</text>
+    <text x="88" y="586" font-size="22" fill="#1E2833">对象的生命周期</text>
+  </g>
+
+  <g id="neutral-elements" data-pptx-bounds="690 310 526 292">
+    <g id="abstraction-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="690 426 40 40" data-pptx-shape-name="abstraction-arrow" fill="#E08A1E" stroke="none">
+      <path d="M 690 436 L 710 436 L 710 426 L 730 446 L 710 466 L 710 456 L 690 456 Z" />
+    </g>
+    <text x="740" y="326" font-size="18" fill="#5A6876">换成中性的说法</text>
+    <rect x="740" y="336" width="10" height="10" fill="#E08A1E" />
+    <text x="764" y="356" font-size="32" font-weight="700" fill="#17324D">设备</text>
+    <rect x="740" y="380" width="10" height="10" fill="#E08A1E" />
+    <text x="764" y="400" font-size="32" font-weight="700" fill="#17324D">文件</text>
+    <rect x="740" y="424" width="10" height="10" fill="#E08A1E" />
+    <text x="764" y="444" font-size="32" font-weight="700" fill="#17324D">任务</text>
+    <rect x="740" y="468" width="10" height="10" fill="#E08A1E" />
+    <text x="764" y="488" font-size="32" font-weight="700" fill="#17324D">对象</text>
+    <rect x="740" y="512" width="10" height="10" fill="#E08A1E" />
+    <text x="764" y="532" font-size="32" font-weight="700" fill="#17324D">责任人</text>
+    <rect x="740" y="556" width="10" height="10" fill="#E08A1E" />
+    <text x="764" y="576" font-size="32" font-weight="700" fill="#17324D">版本</text>
+  </g>
+
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="88 660 1128 24" fill="#5A6876" font-size="16">
+    <text x="88" y="676">PrintFlow</text>
+    <text x="1216" y="676" text-anchor="end">08 / 13</text>
+  </g>
+</svg>

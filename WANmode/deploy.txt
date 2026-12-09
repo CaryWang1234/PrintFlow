@@ -1,0 +1,14 @@
+# 1. 创建管理员账户 + 启用 WAN 模式
+python setup_wan.py
+
+# 2. 设置强 SECRET_KEY（生产环境必须）
+set SECRET_KEY=<64位随机hex>
+
+# 3. 编辑 Caddyfile，填入你的域名或公网 IP
+
+# 4. 启动 Caddy 反向代理
+caddy run --config Caddyfile
+
+# 5. 在路由器上设置端口转发：443 -> 本机
+
+# 6. 从外网访问测试

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="ending" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="page-background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  <rect id="baseline-rule" data-pptx-role="decoration" x="64" y="48" width="2" height="624" fill="#17324D" />
+
+  <g id="page-header" data-pptx-bounds="88 58 1128 196">
+    <text x="88" y="76" font-size="18" fill="#5A6876"><tspan fill="#17324D" font-weight="700">13</tspan> / 收获与下一步</text>
+    <text x="88" y="126" font-size="42" font-weight="700" fill="#17324D">先把备赛的事做好才发现模型能复用到别处</text>
+    <rect x="88" y="250" width="1128" height="1" fill="#D9E0E7" />
+  </g>
+
+  <g id="closing-judgment" data-pptx-bounds="88 282 1128 44">
+    <text x="88" y="316" font-size="30" fill="#1E2833">接下来，先把界面和权限改好，让它能在别的场景直接用。</text>
+  </g>
+
+  <g id="next-step-1" data-pptx-bounds="88 366 352 140">
+    <rect x="88" y="366" width="352" height="140" fill="#F7F9FB" />
+    <text x="108" y="410" font-size="24" font-weight="700" fill="#E08A1E">01</text>
+    <text x="108" y="446" font-size="24" fill="#1E2833">把界面术语换成中性词<tspan x="108" dy="32">同一套界面服务多场景</tspan></text>
+  </g>
+
+  <g id="next-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="442 420 32 32" data-pptx-shape-name="next-arrow-1" fill="#D9E0E7" stroke="none">
+    <path d="M 442 428 L 458 428 L 458 420 L 474 436 L 458 452 L 458 444 L 442 444 Z" />
+  </g>
+
+  <g id="next-step-2" data-pptx-bounds="476 366 352 140">
+    <rect x="476" y="366" width="352" height="140" fill="#F7F9FB" />
+    <text x="496" y="410" font-size="24" font-weight="700" fill="#E08A1E">02</text>
+    <text x="496" y="446" font-size="24" fill="#1E2833">补上多角色账号体系<tspan x="496" dy="32">不同角色看不同内容</tspan></text>
+  </g>
+
+  <g id="next-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="830 420 32 32" data-pptx-shape-name="next-arrow-2" fill="#D9E0E7" stroke="none">
+    <path d="M 830 428 L 846 428 L 846 420 L 862 436 L 846 452 L 846 444 L 830 444 Z" />
+  </g>
+
+  <g id="next-step-3" data-pptx-bounds="864 366 352 140">
+    <rect x="864" y="366" width="352" height="140" fill="#F7F9FB" />
+    <text x="884" y="410" font-size="24" font-weight="700" fill="#E08A1E">03</text>
+    <text x="884" y="446" font-size="24" fill="#1E2833">让优先级规则可配置<tspan x="884" dy="32">按使用场景调整</tspan></text>
+  </g>
+
+  <g id="closing-takeaway" data-pptx-bounds="88 542 1128 98">
+    <rect x="88" y="546" width="1128" height="94" fill="#F2F5F8" />
+    <rect x="88" y="546" width="4" height="94" fill="#E08A1E" />
+    <text x="120" y="604" font-size="30" font-weight="700" fill="#17324D">AI 能写代码，但问题怎么定义、功能怎么取舍、结果对不对，还得我来判断。</text>
+  </g>
+
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="88 660 1128 24" fill="#5A6876" font-size="16">
+    <text x="88" y="676">PrintFlow · 〔姓名〕</text>
+    <text x="1216" y="676" text-anchor="end">13 / 13</text>
+  </g>
+</svg>

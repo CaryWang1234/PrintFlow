@@ -1,0 +1,10 @@
+flask==3.1.0
+flask-socketio==5.4.1
+bambulabs_api>=2.6.0
+paho-mqtt>=2.0.0
+python-dotenv==1.0.1
+requests>=2.28.0
+chromadb>=0.5.0
+sentence-transformers>=3.0.0
+pypdf>=4.0.0
+langchain-text-splitters>=0.2.0

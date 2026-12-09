@@ -1,0 +1,76 @@
+
+[SCAN] Checking 13 SVG file(s)...
+
+[OK] 01_封面.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 02_设备一多管理就成了问题.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 03_七个问题没有一个地方能一次回答.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 04_PrintFlow是什么.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 05_打印完成只是中间一步.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 06_AI共创的分工.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 07_AI会出错所以验证是我的工作.svg - Passed
+   viewBox: 0 0 1280 720
+
+[WARN] 08_从专用到通用的转折.svg - Passed (with warnings)
+   viewBox: 0 0 1280 720
+   [WARN] Noncanonical compact authoring: Authoring SVG contains noncanonical or redundant inherited style declarations (8 change(s)); examples (group:attr None -> value hoists the shared value onto that group; child:attr value -> None drops the copy the child now inherits): derivation-head:fill None -> '#5A6876'; derivation-head:font-size None -> '18'; text[13]:fill '#5A6876' -> None (advisory; normalize with `python3 scripts/compact_svg_styles.py <svg_output> --inplace`, re-stamp pages that carry Chart/Table fallbacks, and rerun the final gate, or leave the explicit form)
+   [WARN] 1 ungrouped top-level Slide-local element(s) in svg_output (<rect> #6); group only logical content units in a top-level <g id="...">. Keep genuine static page framing as a root primitive and declare a supported data-pptx-role such as "background" or "decoration"
+
+[OK] 09_六个要素对照表.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 10_同一套模型能落到哪里.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 11_现在还差什么.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 12_成果与验证.svg - Passed
+   viewBox: 0 0 1280 720
+
+[OK] 13_收获与下一步.svg - Passed
+   viewBox: 0 0 1280 720
+
+================================================================================
+[SUMMARY] Check Summary
+================================================================================
+
+Total files: 13
+  [OK] Fully passed: 12 (92%)
+  [WARN] With warnings: 1 (7%)
+  [ERROR] With errors: 0 (0%)
+
+Provenance categories:
+  blocking: 0          hard findings; gate also requires exit 0
+  introduced: 2        advisory; new or changed
+  inherited: 0         informational; prototype-identical
+  source-import: 0     informational; source-conversion loss
+
+[CARRIERS] Actual-use receipt (informational; not a quota)
+  Pages: 13 | text: 225 | images: 5 | icons: 27
+  Geometry: SVG elements 102 | native presets 7 | page-frame elements 26 | marker uses 0
+  Effects: inline emphasis 13 (pages 12) | gradients 0 (pages 0) | filters 0 (pages 0) | text effects 0 (pages 0)
+  Native objects: charts 0 | tables 1 | formulas 0
+  Presets: chevron x5, rightArrow x2
+  Relationship pages: 13 (§IX names order / link / parent / membership) | pages carrying a preset or connector: 2
+  Largest image-frame share on image pages: 17.2%–25.6%
+
+[OK] spec_lock anchor comparison: no additional contextual colors/fonts or out-of-band font sizes
+
+[TIP] Common fixes:
+  1. XML well-formedness: write typography as raw Unicode (—, ©, →, NBSP); escape XML reserved chars as &amp; &lt; &gt; &quot; &apos; — never use HTML named entities like &nbsp; &mdash; &copy;
+  2. viewBox issues: root viewBox is the canvas authority (see references/canvas-formats.md)
+  3. Paint recommendation: generated SVG prefers uppercase #RRGGBB plus channel-specific opacity; compatible alternatives remain non-blocking
+  4. foreignObject: Use <text> + <tspan> for manual line breaks
+  5. Font issues: use PPT-safe exported typefaces (e.g. Arial / Consolas, with the CJK face of the deck language)

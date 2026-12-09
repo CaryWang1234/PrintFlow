@@ -1,0 +1,2143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>XplorePrint - FRC Team 11019 Xplore | 3D Printer Management</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="icon" type="image/png" href="/static/icon.png">
+</head>
+<body>
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <img src="/static/benchy.png" alt="Benchy" class="loading-benchy">
+            <div class="loading-title">XplorePrint</div>
+            <div class="loading-subtitle">FRC Team 11019</div>
+            <div class="loading-spinner">
+                <div class="spinner-dot"></div>
+                <div class="spinner-dot"></div>
+                <div class="spinner-dot"></div>
+            </div>
+            <div class="loading-text" data-i18n="loading.text">Loading...</div>
+        </div>
+    </div>
+    <div class="app-container">
+        <!-- Nav Rail (Collapsible Sidebar) -->
+        <aside class="nav-rail" id="navRail">
+            <div class="nav-rail-header">
+                <div class="nav-rail-logo">
+                    <img class="logo-icon" src="/static/icon.png" alt="XplorePrint">
+                    <span class="nav-rail-brand">XplorePrint</span>
+                </div>
+                <button class="nav-toggle" id="navToggle" onclick="manager._toggleNavRail()" title="Toggle navigation">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                </button>
+            </div>
+
+            <nav class="nav-rail-items">
+                <a href="#" class="nav-item active" data-view="dashboard">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="7" height="7" rx="1"/>
+                        <rect x="14" y="3" width="7" height="7" rx="1"/>
+                        <rect x="3" y="14" width="7" height="7" rx="1"/>
+                        <rect x="14" y="14" width="7" height="7" rx="1"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.dashboard">Dashboard</span>
+                </a>
+                <a href="#" class="nav-item" data-view="printers">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/>
+                        <path d="M6 14h12v8H6z"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.printers">Printers</span>
+                </a>
+                <a href="#" class="nav-item" data-view="operations">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polygon points="5 3 19 12 5 21 5 3"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.operations">Operations</span>
+                </a>
+                <a href="#" class="nav-item" data-view="queue">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="8" y1="6" x2="21" y2="6"/>
+                        <line x1="8" y1="12" x2="21" y2="12"/>
+                        <line x1="8" y1="18" x2="21" y2="18"/>
+                        <line x1="3" y1="6" x2="3.01" y2="6"/>
+                        <line x1="3" y1="12" x2="3.01" y2="12"/>
+                        <line x1="3" y1="18" x2="3.01" y2="18"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.queue">Queue</span>
+                </a>
+                <a href="#" class="nav-item" data-view="partsLibrary">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.parts_library">FRC Parts</span>
+                </a>
+                <a href="#" class="nav-item" data-view="partsBoard">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="7" height="7" rx="1"/>
+                        <rect x="14" y="3" width="7" height="7" rx="1"/>
+                        <rect x="3" y="14" width="7" height="7" rx="1"/>
+                        <rect x="14" y="14" width="7" height="7" rx="1"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.parts_board">Parts Board</span>
+                </a>
+                <a href="#" class="nav-item" data-view="filaments">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <circle cx="12" cy="12" r="6"/>
+                        <circle cx="12" cy="12" r="2"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.filaments">Filaments</span>
+                </a>
+                <a href="#" class="nav-item" data-view="history">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12 6 12 12 16 14"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.history">History</span>
+                </a>
+                <a href="#" class="nav-item" data-view="competitions">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                        <line x1="16" y1="2" x2="16" y2="6"/>
+                        <line x1="8" y1="2" x2="8" y2="6"/>
+                        <line x1="3" y1="10" x2="21" y2="10"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.competitions">Competitions</span>
+                </a>
+                <a href="#" class="nav-item" data-view="fileManager">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/>
+                        <line x1="12" y1="11" x2="12" y2="17"/>
+                        <line x1="9" y1="14" x2="15" y2="14"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.file_manager">File Manager</span>
+                </a>
+                <a href="#" class="nav-item" data-view="competition">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                        <path d="M2 17l10 5 10-5"/>
+                        <path d="M2 12l10 5 10-5"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.competition_tools">Competition Tools</span>
+                </a>
+                <a href="#" class="nav-item" data-view="toolbox">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14.7 6.3a1 1 0 000-1.4l-1.5-1.5a1 1 0 00-1.4 0l-3.5 3.5a1 1 0 000 1.4l1.5 1.5a1 1 0 001.4 0l3.5-3.5z"/>
+                        <path d="M6.5 10.5l-3 3a1 1 0 000 1.4l2.5 2.5a1 1 0 001.4 0l3-3"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.toolbox">Toolbox</span>
+                </a>
+                <a href="#" class="nav-item" data-view="kb">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M4 19.5A2.5 2.5 0 016.5 17H20"/>
+                        <path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/>
+                        <line x1="9" y1="7" x2="16" y2="7"/>
+                        <line x1="9" y1="11" x2="14" y2="11"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.kb">Knowledge Base</span>
+                </a>
+                <a href="#" class="nav-item" data-view="g3d">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 01-9 9"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.g3d">Git for 3D</span>
+                </a>
+                <a href="#" class="nav-item" data-view="inspect">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.inspect">Print Inspect</span>
+                </a>
+                <a href="#" class="nav-item" data-view="hmsLibrary">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.hms_library">HMS Library</span>
+                </a>
+
+                <div class="nav-rail-divider"></div>
+
+                <a href="#" class="nav-item" data-view="settings">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.settings">Settings</span>
+                </a>
+            </nav>
+
+            <div class="nav-rail-footer">
+                <div class="connection-status">
+                    <span class="status-dot" id="serverStatus"></span>
+                    <span class="nav-label" id="serverStatusText" data-i18n="nav.server_running">Server Running</span>
+                </div>
+                <button id="logoutBtn" class="btn-logout" style="display:none;" onclick="manager.logout()">
+                    <svg class="nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 01-2-2V5a2 2 0 012-2h4"/>
+                        <polyline points="16 17 21 12 16 7"/>
+                        <line x1="21" y1="12" x2="9" y2="12"/>
+                    </svg>
+                    <span class="nav-label" data-i18n="nav.sign_out">Sign Out</span>
+                </button>
+            </div>
+        </aside>
+        <div class="sidebar-overlay" id="sidebarOverlay" onclick="manager._toggleSidebar()"></div>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Top Bar -->
+            <header class="top-bar" id="topBar">
+                <div class="top-bar-left">
+                    <span class="top-bar-title" id="topBarTitle" data-i18n="dashboard.title">Dashboard</span>
+                    <span class="top-bar-separator"></span>
+                    <span class="top-bar-subtitle" data-i18n="nav.brand_subtitle">3D Print Control</span>
+                </div>
+                <div class="top-bar-right">
+                    <!-- Printer Quick Status -->
+                    <div class="top-bar-indicator" id="topBarPrinterStatus" onclick="manager.switchView('dashboard')" title="">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><rect x="6" y="2" width="12" height="6" rx="1"/><rect x="6" y="14" width="12" height="6" rx="1"/><path d="M6 8h12v6H6z" opacity="0.3"/></svg>
+                        <span class="top-bar-indicator-value" id="topBarPrinterCount">--/--</span>
+                    </div>
+                    <!-- Queue Indicator -->
+                    <div class="top-bar-indicator" id="topBarQueueStatus" onclick="manager.switchView('queue')" title="">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M8 6h13"/><path d="M8 12h13"/><path d="M8 18h13"/><circle cx="4" cy="6" r="1" fill="currentColor"/><circle cx="4" cy="12" r="1" fill="currentColor"/><circle cx="4" cy="18" r="1" fill="currentColor"/></svg>
+                        <span class="top-bar-indicator-value" id="topBarQueueCount">0</span>
+                    </div>
+                    <!-- Alert Bell -->
+                    <div class="top-bar-indicator top-bar-alert-bell" id="topBarAlertBell" onclick="manager.switchView('filaments')" title="">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+                        <span class="top-bar-badge" id="topBarAlertCount" style="display:none;">0</span>
+                    </div>
+                    <span class="top-bar-divider"></span>
+                    <!-- Connection Status -->
+                    <div class="top-bar-status" id="topBarStatus">
+                        <span class="status-dot" id="topBarStatusDot"></span>
+                        <span class="top-bar-status-text" id="topBarStatusText" data-i18n="status.online">Online</span>
+                    </div>
+                    <!-- Language Toggle -->
+                    <button class="top-bar-lang-btn" onclick="toggleLang()" title="Switch Language">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+                        </svg>
+                        <span id="topBarLang">EN</span>
+                    </button>
+                    <!-- Mobile Nav Dropdown -->
+                    <select class="mobile-nav-select" id="mobileNavSelect" onchange="manager._onMobileNavChange(this.value)">
+                        <option value="dashboard" data-i18n="nav.dashboard">Dashboard</option>
+                        <option value="printers" data-i18n="nav.printers">Printers</option>
+                        <option value="operations" data-i18n="nav.operations">Operations</option>
+                        <option value="queue" data-i18n="nav.queue">Queue</option>
+                        <option value="partsLibrary" data-i18n="nav.parts_library">FRC Parts</option>
+                        <option value="partsBoard" data-i18n="nav.parts_board">Parts Board</option>
+                        <option value="filaments" data-i18n="nav.filaments">Filaments</option>
+                        <option value="history" data-i18n="nav.history">History</option>
+                        <option value="competitions" data-i18n="nav.competitions">Competitions</option>
+                        <option value="fileManager" data-i18n="nav.file_manager">File Manager</option>
+                        <option value="competition" data-i18n="nav.competition_tools">Competition Tools</option>
+                        <option value="toolbox" data-i18n="nav.toolbox">Toolbox</option>
+                        <option value="kb" data-i18n="nav.kb">Knowledge Base</option>
+                        <option value="g3d" data-i18n="nav.g3d">Git for 3D</option>
+                        <option value="inspect" data-i18n="nav.inspect">Print Inspect</option>
+                        <option value="hmsLibrary" data-i18n="nav.hms_library">HMS Library</option>
+                        <option value="settings" data-i18n="nav.settings">Settings</option>
+                    </select>
+                </div>
+            </header>
+
+            <!-- Dashboard View -->
+            <section id="dashboardView" class="view active">
+                <!-- Hero Section: Asymmetric Layout -->
+                <div class="dash-hero">
+                    <div class="dash-hero-main">
+                        <div class="dash-overview-card">
+                            <div class="dash-overview-header">
+                                <h3 data-i18n="dash.overview_title">Fleet Overview</h3>
+                                <div class="dash-overview-actions">
+                                    <button class="btn btn-sm btn-primary" onclick="manager.connectAll()">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                                        <span data-i18n="dashboard.connect_all">Connect All</span>
+                                    </button>
+                                    <button class="btn btn-sm btn-outline" onclick="showAddPrinterModal()">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                                        <span data-i18n="dashboard.add_printer">Add Printer</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="dash-overview-body">
+                                <div class="dash-ring-container">
+                                    <svg class="dash-ring-chart" id="dashRingChart" viewBox="0 0 200 200">
+                                        <defs>
+                                            <linearGradient id="ringGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" style="stop-color:var(--accent-blue);stop-opacity:1" />
+                                                <stop offset="100%" style="stop-color:var(--accent-cyan);stop-opacity:1" />
+                                            </linearGradient>
+                                        </defs>
+                                        <circle class="dash-ring-bg" cx="100" cy="100" r="80" fill="none" stroke="var(--border-color)" stroke-width="12"/>
+                                        <circle class="dash-ring-progress" id="dashRingProgress" cx="100" cy="100" r="80" fill="none" stroke="url(#ringGradient)" stroke-width="12" stroke-linecap="round" stroke-dasharray="502.65" stroke-dashoffset="502.65" transform="rotate(-90 100 100)"/>
+                                    </svg>
+                                    <div class="dash-ring-center">
+                                        <span class="dash-ring-value" id="dashRingValue">0%</span>
+                                        <span class="dash-ring-label" id="dashRingLabel" data-i18n="dash.online_rate">Online Rate</span>
+                                    </div>
+                                </div>
+                                <div class="dash-stats-compact">
+                                    <div class="dash-stat-item">
+                                        <span class="dash-stat-value" id="statTotal">0</span>
+                                        <span class="dash-stat-label" data-i18n="dashboard.total_printers">Total Printers</span>
+                                    </div>
+                                    <div class="dash-stat-item online">
+                                        <span class="dash-stat-value" id="statOnline">0</span>
+                                        <span class="dash-stat-label" data-i18n="dashboard.online">Online</span>
+                                    </div>
+                                    <div class="dash-stat-item printing">
+                                        <span class="dash-stat-value" id="statPrinting">0</span>
+                                        <span class="dash-stat-label" data-i18n="dashboard.printing">Printing</span>
+                                    </div>
+                                    <div class="dash-stat-item error">
+                                        <span class="dash-stat-value" id="statError">0</span>
+                                        <span class="dash-stat-label" data-i18n="dashboard.error">Error</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dash-hero-side">
+                        <div class="dash-mini-card dash-today-card">
+                            <div class="dash-mini-header">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                                    <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                                    <polyline points="14 2 14 8 20 8"/>
+                                    <line x1="16" y1="13" x2="8" y2="13"/>
+                                    <line x1="16" y1="17" x2="8" y2="17"/>
+                                    <polyline points="10 9 9 9 8 9"/>
+                                </svg>
+                                <span data-i18n="dash.usage_overview">Usage Overview</span>
+                            </div>
+                            <div class="dash-today-content" id="dashTodaySummary">
+                                <div class="dash-today-grid">
+                                    <div class="dash-today-item">
+                                        <span class="dash-today-value" id="todayPrints">0</span>
+                                        <span class="dash-today-label" data-i18n="dash.total_prints">Total Prints</span>
+                                    </div>
+                                    <div class="dash-today-item">
+                                        <span class="dash-today-value" id="todayFilament">0g</span>
+                                        <span class="dash-today-label" data-i18n="dash.total_filament_used">Total Filament</span>
+                                    </div>
+                                    <div class="dash-today-item">
+                                        <span class="dash-today-value" id="todaySuccessRate">--%</span>
+                                        <span class="dash-today-label" data-i18n="dash.today_success_rate">Success Rate</span>
+                                    </div>
+                                    <div class="dash-today-item">
+                                        <span class="dash-today-value" id="todayQueuePending">0</span>
+                                        <span class="dash-today-label" data-i18n="dash.queue_pending">Queue Pending</span>
+                                    </div>
+                                </div>
+                                <div class="dash-today-extra" id="dashTodayExtra">
+                                    <div class="dash-today-event" id="todayEvent">
+                                        <span class="dash-no-activity" data-i18n="dash.no_upcoming_event">No upcoming events</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Message Bar -->
+                <div class="message-bar" id="messageBar" onclick="showMessagesModal()" style="display:none;">
+                    <div class="message-bar-content">
+                        <svg class="message-bar-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/>
+                            <line x1="12" y1="9" x2="12" y2="13"/>
+                            <line x1="12" y1="17" x2="12.01" y2="17"/>
+                        </svg>
+                        <span class="message-bar-text" id="messageBarText"></span>
+                        <span class="message-bar-count" id="messageBarCount"></span>
+                        <svg class="message-bar-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="9 18 15 12 9 6"/>
+                        </svg>
+                    </div>
+                </div>
+
+                <div class="section-header">
+                    <h3 data-i18n="dashboard.printer_status">Printer Status</h3>
+                </div>
+                <div class="printer-grid" id="printerGrid">
+                    <div class="empty-state" id="emptyState">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+                        <p data-i18n="dashboard.no_printers">No printers yet</p>
+                        <span data-i18n="dashboard.no_printers_hint">Click "Add Printer" to start managing your 3D printers</span>
+                    </div>
+                </div>
+                <div class="inspect-popup" id="inspectPopup" style="display:none;">
+                    <div class="inspect-popup-header">
+                        <span class="inspect-popup-title" data-i18n="dashboard.inspection_result">Print Inspection Result</span>
+                        <button class="inspect-popup-close" onclick="document.getElementById('inspectPopup').style.display='none'">&times;</button>
+                    </div>
+                    <div class="inspect-popup-body" id="inspectPopupBody"></div>
+                </div>
+            </section>
+
+            <!-- Printers View -->
+            <section id="printersView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="printers.title">Printer Management</h2>
+                    <button class="btn btn-primary" onclick="showAddPrinterModal()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        <span data-i18n="printers.add_printer">Add Printer</span>
+                    </button>
+                </header>
+                <div class="printer-list" id="printerListDetail"></div>
+            </section>
+
+            <!-- Queue View -->
+            <section id="queueView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="queue.title">Print Queue</h2>
+                    <div class="header-actions">
+                        <button class="btn btn-outline" onclick="manager.sortQueue('default')" title="Sort by priority and time">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="19 12 12 5 5 12"/></svg>
+                            <span data-i18n="queue.default_sort">Default Sort</span>
+                        </button>
+                        <button class="btn btn-outline" onclick="manager.sortQueue('smart')" title="Smart sort by subsystem grouping">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="15.5"/></svg>
+                            <span data-i18n="queue.smart_sort">Smart Sort</span>
+                        </button>
+                        <button class="btn btn-outline" onclick="showQueueModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            <span data-i18n="queue.add_task">Add Task</span>
+                        </button>
+                        <button class="btn btn-outline btn-danger" onclick="manager.clearQueue()" data-i18n="queue.clear">Clear Queue</button>
+                    </div>
+                </header>
+                <div class="schedule-panel" id="schedulePanel">
+                    <div class="schedule-panel-header">
+                        <div class="schedule-panel-title">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/><line x1="12" y1="22" x2="12" y2="15.5"/><line x1="22" y1="8.5" x2="12" y2="15.5"/><line x1="2" y1="8.5" x2="12" y2="15.5"/></svg>
+                            <span data-i18n="queue.smart_scheduling">Smart Scheduling</span>
+                            <span class="badge badge-info" id="scheduleBadge" data-i18n="queue.not_calculated">Not calculated</span>
+                        </div>
+                        <div class="schedule-panel-actions">
+                            <button class="btn btn-outline btn-sm" onclick="manager.previewSchedule()" id="btnPreviewSchedule">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                                <span data-i18n="queue.calculate_scores">Calculate Scores</span>
+                            </button>
+                            <button class="btn btn-outline btn-sm" onclick="manager.applySchedule()" id="btnApplySchedule">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span data-i18n="queue.apply_sort">Apply Sort</span>
+                            </button>
+                            <button class="btn btn-primary btn-sm" onclick="manager.startScheduledJobs()" id="btnStartSchedule">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                <span data-i18n="queue.start_printing">Start Printing</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="schedule-weights" id="scheduleWeights">
+                        <div class="schedule-weight-header" onclick="manager.toggleWeights()">
+                            <div class="schedule-weight-title">
+                                <svg class="schedule-weight-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polyline points="6 9 12 15 18 9"/></svg>
+                                <span data-i18n="queue.weight_config">Score Weight Configuration</span>
+                            </div>
+                            <span class="schedule-weight-summary">
+                                <strong id="weightTotal">100</strong>%
+                            </span>
+                        </div>
+                        <div class="schedule-weight-body">
+                            <div class="schedule-weight-items">
+                                <div class="schedule-weight-item">
+                                    <label data-i18n="queue.weight_priority">Priority</label>
+                                    <input type="range" min="0" max="100" step="5" value="40" id="weightPriority" oninput="manager.updateWeightLabels()">
+                                    <span class="schedule-weight-value" id="weightPriorityValue">40%</span>
+                                </div>
+                                <div class="schedule-weight-item">
+                                    <label data-i18n="queue.weight_duration">Print Duration</label>
+                                    <input type="range" min="0" max="100" step="5" value="25" id="weightTime" oninput="manager.updateWeightLabels()">
+                                    <span class="schedule-weight-value" id="weightTimeValue">25%</span>
+                                </div>
+                                <div class="schedule-weight-item">
+                                    <label data-i18n="queue.weight_printer">Printer Status</label>
+                                    <input type="range" min="0" max="100" step="5" value="20" id="weightPrinter" oninput="manager.updateWeightLabels()">
+                                    <span class="schedule-weight-value" id="weightPrinterValue">20%</span>
+                                </div>
+                                <div class="schedule-weight-item">
+                                    <label data-i18n="queue.weight_continuity">Subsystem Continuity</label>
+                                    <input type="range" min="0" max="100" step="5" value="15" id="weightSubsystem" oninput="manager.updateWeightLabels()">
+                                    <span class="schedule-weight-value" id="weightSubsystemValue">15%</span>
+                                </div>
+                                <div class="schedule-weight-item">
+                                    <label data-i18n="queue.weight_robot">Robot Priority</label>
+                                    <input type="range" min="0" max="100" step="5" value="0" id="weightRobot" oninput="manager.updateWeightLabels()">
+                                    <span class="schedule-weight-value" id="weightRobotValue">0%</span>
+                                </div>
+                                <div class="schedule-weight-item">
+                                    <label data-i18n="queue.weight_assigned">Member Assignment</label>
+                                    <input type="range" min="0" max="100" step="5" value="0" id="weightAssigned" oninput="manager.updateWeightLabels()">
+                                    <span class="schedule-weight-value" id="weightAssignedValue">0%</span>
+                                </div>
+                            </div>
+                            <div class="schedule-weight-footer">
+                                <button class="btn btn-sm btn-outline" onclick="event.stopPropagation();manager.resetWeights()" data-i18n="queue.reset_default">Reset Default</button>
+                                <button class="btn btn-sm btn-primary" onclick="event.stopPropagation();manager.saveWeights()" data-i18n="queue.save_config">Save Config</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="schedule-panel-body" id="schedulePanelBody">
+                        <p class="schedule-hint" data-i18n="queue.sort_hint">Click "Calculate Scores" to evaluate all pending tasks. The system will auto-sort based on your configured weights.</p>
+                    </div>
+                </div>
+                <div class="queue-container" id="queueContainer"></div>
+            </section>
+
+            <!-- Parts Library View -->
+            <section id="partsLibraryView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="parts_library.title">FRC Parts Library</h2>
+                    <div class="header-actions">
+                        <button class="btn btn-primary" onclick="manager.showPartModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            <span data-i18n="parts_library.add_part">Add Part</span>
+                        </button>
+                    </div>
+                </header>
+                <div class="parts-library-toolbar">
+                    <select class="form-input" id="partsCategoryFilter" onchange="manager.filterPartsLibrary()" style="width:200px;">
+                        <option value="" data-i18n="parts_library.all_categories">All Categories</option>
+                    </select>
+                </div>
+                <div class="parts-grid" id="partsGrid"></div>
+            </section>
+
+            <!-- Parts Board View -->
+            <section id="partsBoardView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="parts_board.title">Parts Status Board</h2>
+                    <div class="header-actions">
+                        <select class="form-input" id="boardRobotFilter" onchange="manager.loadPartsBoard()" style="width:180px;">
+                            <option value="" data-i18n="parts_board.all_robots">All Robots</option>
+                        </select>
+                        <button class="btn btn-outline" onclick="showRobotModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            <span data-i18n="parts_board.manage_robots">Manage Robots</span>
+                        </button>
+                    </div>
+                </header>
+                <div class="kanban-board" id="kanbanBoard">
+                    <div class="kanban-column">
+                        <div class="kanban-column-header needed" data-i18n="parts_board.to_print">To Print</div>
+                        <div class="kanban-column-body" id="kanbanNeeded"></div>
+                    </div>
+                    <div class="kanban-column">
+                        <div class="kanban-column-header printing" data-i18n="parts_board.printing">Printing</div>
+                        <div class="kanban-column-body" id="kanbanPrinting"></div>
+                    </div>
+                    <div class="kanban-column">
+                        <div class="kanban-column-header done" data-i18n="parts_board.completed">Completed</div>
+                        <div class="kanban-column-body" id="kanbanDone"></div>
+                    </div>
+                    <div class="kanban-column">
+                        <div class="kanban-column-header installed" data-i18n="parts_board.installed">Installed</div>
+                        <div class="kanban-column-body" id="kanbanInstalled"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Filaments View -->
+            <section id="filamentsView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="filaments.title">Filament Inventory</h2>
+                    <div style="display:flex;gap:8px;">
+                        <button class="btn btn-outline" onclick="manager.toggleFilamentAlerts()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;"><path d="M18 8A6 6 0 006 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 01-3.46 0"/></svg>
+                            <span data-i18n="filaments.alerts_title">Stock Alerts</span>
+                            <span class="alert-count" id="filamentAlertCount" style="display:none;">0</span>
+                        </button>
+                        <button class="btn btn-primary" onclick="showFilamentModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            <span data-i18n="filaments.add_filament">Add Filament</span>
+                        </button>
+                    </div>
+                </header>
+                <!-- Stock Alerts Panel -->
+                <div id="filamentAlerts" class="filament-alerts-panel" style="display:none;"></div>
+                <div class="filament-grid" id="filamentGrid">
+                    <div class="empty-state">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                        <p data-i18n="filaments.no_records">No filament records yet</p>
+                        <span data-i18n="filaments.no_records_hint">Add filaments to track inventory and usage</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- History View -->
+            <section id="historyView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="history.title">Print History</h2>
+                    <div class="header-actions">
+                        <button class="btn btn-outline" onclick="manager.exportHistory()" data-i18n="history.export_csv">Export CSV</button>
+                        <button class="btn btn-outline btn-danger" onclick="manager.clearHistory()" data-i18n="history.clear_records">Clear Records</button>
+                    </div>
+                </header>
+                <div class="history-stats" id="historyStats"></div>
+                <div class="history-table-container" id="historyTable"></div>
+            </section>
+
+            <!-- Competitions View -->
+            <section id="competitionsView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="competitions.title">Competition Management</h2>
+                    <div style="display:flex;gap:8px;">
+                        <button class="btn btn-outline" onclick="manager.openTBAImport()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            <span data-i18n="tba.import_events">Import from TBA</span>
+                        </button>
+                        <button class="btn btn-primary" onclick="showCompetitionModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            <span data-i18n="competitions.add_competition">Add Competition</span>
+                        </button>
+                    </div>
+                </header>
+                <!-- Competition List View -->
+                <div id="compListView">
+                    <div class="competition-grid" id="competitionGrid"></div>
+                </div>
+                <!-- Competition Detail Panel -->
+                <div id="compDetailView" class="comp-detail-view" style="display:none">
+                    <div class="comp-detail-header">
+                        <button class="btn btn-outline btn-sm" onclick="manager.closeCompDetail()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16"><polyline points="15 18 9 12 15 6"/></svg>
+                            <span data-i18n="competitions.back_to_list">Back to List</span>
+                        </button>
+                        <h2 id="compDetailTitle" class="comp-detail-title"></h2>
+                        <div class="comp-detail-actions">
+                            <button class="btn btn-sm btn-outline" id="compTBASyncBtn" onclick="manager.syncTBAData()" style="display:none;">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M21 2v6h-6"/><path d="M3 12a9 9 0 0 1 15-6.7L21 8"/><path d="M3 22v-6h6"/><path d="M21 12a9 9 0 0 1-15 6.7L3 16"/></svg>
+                                <span data-i18n="tba.sync_btn">Sync from TBA</span>
+                            </button>
+                            <button class="btn btn-sm btn-outline" onclick="manager.editCompetition()">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="14" height="14"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                                <span data-i18n="comp.edit">Edit</span>
+                            </button>
+                        </div>
+                    </div>
+                    <!-- Tab Navigation -->
+                    <div class="comp-tabs" id="compTabs">
+                        <button class="comp-tab active" data-tab="overview" data-i18n="comp.tab_overview">Overview</button>
+                        <button class="comp-tab" data-tab="checklist" data-i18n="comp.tab_checklist">Print Checklist</button>
+                        <button class="comp-tab" data-tab="team" data-i18n="comp.tab_team">Team</button>
+                        <button class="comp-tab" data-tab="timeline" data-i18n="comp.tab_timeline">Timeline</button>
+                        <button class="comp-tab" data-tab="archive" data-i18n="comp.tab_archive">Archive</button>
+                    </div>
+                    <!-- Tab Content -->
+                    <div class="comp-tab-content">
+                        <div id="compTabOverview" class="comp-tab-pane active"></div>
+                        <div id="compTabChecklist" class="comp-tab-pane"></div>
+                        <div id="compTabTeam" class="comp-tab-pane"></div>
+                        <div id="compTabTimeline" class="comp-tab-pane"></div>
+                        <div id="compTabArchive" class="comp-tab-pane"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- File Manager View -->
+            <section id="fileManagerView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="file_manager.title">File Manager</h2>
+                </header>
+                <div class="file-manager-container">
+                    <div class="fm-printer-bar">
+                        <div class="fm-printer-bar-label">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px;"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18"/></svg>
+                            <span data-i18n="file_manager.target_printer">Target Printer</span>
+                        </div>
+                        <select class="form-input fm-printer-select" id="fmPrinterSelect">
+                            <option value="" data-i18n="file_manager.select_printer">Select printer...</option>
+                        </select>
+                        <span class="fm-printer-status" id="fmPrinterStatus"></span>
+                        <button class="btn btn-sm btn-outline" onclick="manager.refreshFiles()" style="margin-left:auto;">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+                            <span data-i18n="file_manager.refresh">Refresh</span>
+                        </button>
+                    </div>
+                    <div class="file-manager-left">
+                        <div class="fm-card">
+                            <div class="fm-card-header">
+                                <h3 data-i18n="file_manager.upload_file">Upload File</h3>
+                                <span class="fm-card-subtitle" data-i18n="file_manager.upload_subtitle">Supports .gcode / .3mf / .gcode.3mf</span>
+                            </div>
+                            <div class="fm-upload-zone" id="uploadZone">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:48px;height:48px;margin-bottom:12px;opacity:0.5;">
+                                    <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                                    <polyline points="17 8 12 3 7 8"/>
+                                    <line x1="12" y1="3" x2="12" y2="15"/>
+                                </svg>
+                                <p data-i18n="file_manager.drag_hint">Drag files here or click to upload</p>
+                                <span data-i18n="file_manager.max_size">Max 200MB</span>
+                                <input type="file" id="fileInput" accept=".gcode,.3mf,.gcode.3mf" style="display:none">
+                            </div>
+                            <div class="fm-upload-actions">
+                                <button class="btn btn-primary btn-sm" id="uploadBtn" disabled onclick="manager.uploadToStorage()">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="5 12 12 5 19 12"/></svg>
+                                    <span data-i18n="file_manager.save_to_server">Save to Server</span>
+                                </button>
+                                <button class="btn btn-outline btn-sm" id="uploadDirectBtn" disabled onclick="manager.uploadFile()">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><line x1="12" y1="5" x2="12" y2="19"/><polyline points="5 12 12 5 19 12"/></svg>
+                                    <span data-i18n="file_manager.upload_direct">Upload to Printer Directly</span>
+                                </button>
+                            </div>
+                            <div class="upload-progress" id="uploadProgress" style="display:none;">
+                                <div class="upload-progress-header">
+                                    <span id="uploadProgressLabel" data-i18n="file_manager.uploading">Uploading...</span>
+                                    <span id="uploadProgressPercent">0%</span>
+                                </div>
+                                <div class="progress-bar">
+                                    <div class="progress-fill" id="uploadProgressFill"></div>
+                                </div>
+                                <div class="upload-progress-info">
+                                    <span id="uploadProgressSize">0 / 0 MB</span>
+                                    <span id="uploadProgressSpeed"></span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="file-manager-right">
+                        <div class="fm-tabs">
+                            <button class="fm-tab-btn active" data-tab="storage" onclick="manager.switchFileTab('storage')">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M17 8H7V5a2 2 0 012-2h10a2 2 0 012 2v3z"/><rect x="3" y="10" width="18" height="10" rx="2"/></svg>
+                                <span data-i18n="file_manager.server_files">Server Files</span>
+                            </button>
+                            <button class="fm-tab-btn" data-tab="printer" onclick="manager.switchFileTab('printer')">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><path d="M3 6h18"/></svg>
+                                <span data-i18n="file_manager.printer_files">Printer Files</span>
+                            </button>
+                        </div>
+                        <div class="fm-tab-content" id="storageTab">
+                            <div class="fm-file-list" id="storageFileList">
+                                <div class="empty-state">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+                                    <p data-i18n="file_manager.loading_server">Loading server files...</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="fm-tab-content" id="printerTab" style="display:none;">
+                            <div class="fm-file-list" id="fmFileList">
+                                <div class="empty-state">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+                                    <p data-i18n="file_manager.select_printer_hint">Please select a printer and refresh</p>
+                                    <span data-i18n="file_manager.select_printer_hint2">Select a printer then click refresh to view files</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Operations View -->
+            <section id="operationsView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="operations.title">Print Operations</h2>
+                </header>
+                <div class="operations-container" id="operationsContainer">
+                    <div class="empty-state">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 9V2h12v7M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+                        <p data-i18n="operations.select_printer">Please select a printer first</p>
+                        <span data-i18n="operations.select_printer_hint">Select a printer from the dropdown above to operate</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- G3D - Git for 3D Prints View -->
+            <section id="g3dView" class="view">
+                <header class="page-header">
+                    <h2><span style="display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:6px;margin-right:8px;vertical-align:middle;"><img src="/static/gittd.png" alt="G3D" style="width:42px;height:42px;"></span> <span data-i18n="g3d.title">Git for 3D Prints</span></h2>
+                    <span class="page-header-badge" style="background:var(--accent-purple);" data-i18n="g3d.version_control">Version Control</span>
+                </header>
+                <div id="g3dContent">
+                    <div class="g3d-toolbar">
+                        <button class="btn btn-primary" onclick="manager.showG3DCreateProject()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                            <span data-i18n="g3d.new_project">New Project</span>
+                        </button>
+                        <div class="g3d-search-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                            <input type="text" data-i18n-placeholder="g3d.search_placeholder" placeholder="Search projects..." oninput="manager._g3dFilterProjects(this.value)">
+                        </div>
+                        <div class="g3d-view-toggle">
+                            <button data-mode="list" class="active" onclick="manager.toggleG3DView('list')" title="List View">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+                            </button>
+                            <button data-mode="grid" onclick="manager.toggleG3DView('grid')" title="Grid View">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="g3d-project-list" id="g3dProjectList">
+                        <div class="empty-state">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 00.33 1.82l.06.06a2 2 0 010 2.83 2 2 0 01-2.83 0l-.06-.06a1.65 1.65 0 00-1.82-.33 1.65 1.65 0 00-1 1.51V21a2 2 0 01-2 2 2 2 0 01-2-2v-.09A1.65 1.65 0 009 19.4a1.65 1.65 0 00-1.82.33l-.06.06a2 2 0 01-2.83 0 2 2 0 010-2.83l.06-.06A1.65 1.65 0 004.68 15a1.65 1.65 0 00-1.51-1H3a2 2 0 01-2-2 2 2 0 012-2h.09A1.65 1.65 0 004.6 9a1.65 1.65 0 00-.33-1.82l-.06-.06a2 2 0 010-2.83 2 2 0 012.83 0l.06.06A1.65 1.65 0 009 4.68a1.65 1.65 0 001-1.51V3a2 2 0 012-2 2 2 0 012 2v.09a1.65 1.65 0 001 1.51 1.65 1.65 0 001.82-.33l.06-.06a2 2 0 012.83 0 2 2 0 010 2.83l-.06.06A1.65 1.65 0 0019.4 9a1.65 1.65 0 001.51 1H21a2 2 0 012 2 2 2 0 01-2 2h-.09a1.65 1.65 0 00-1.51 1z"/></svg>
+                            <p data-i18n="g3d.no_projects">No projects yet</p>
+                            <span data-i18n="g3d.no_projects_hint">Create your first project to manage 3D prints and CAD files</span>
+                        </div>
+                    </div>
+                </div>
+                <div id="g3dDetail" style="display:none;">
+                    <div class="g3d-detail-header">
+                        <div class="g3d-detail-header-row">
+                            <button class="btn btn-outline btn-sm" onclick="manager.g3dBackToList()">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polyline points="15 18 9 12 15 6"/></svg>
+                                <span data-i18n="g3d.back_to_list">Back to Project List</span>
+                            </button>
+                            <div class="g3d-detail-header-right">
+                                <button class="btn btn-outline btn-sm" onclick="manager._g3dForkCurrentProject()">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 01-9 9"/></svg>
+                                    <span data-i18n="g3d.fork">Fork</span>
+                                </button>
+                                <button class="btn btn-outline btn-sm" id="g3dMergeBtn" onclick="manager._g3dShowMergeDialog()" style="display:none;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                                    <span data-i18n="g3d.merge">Merge</span>
+                                </button>
+                                <button class="btn btn-outline btn-sm" onclick="manager._g3dEditProject()" data-i18n="g3d.edit_project">Edit Project</button>
+                                <button class="btn btn-danger btn-sm" onclick="manager.g3dDeleteCurrentProject()" data-i18n="g3d.delete_project">Delete Project</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="g3d-repo-header">
+                        <div class="g3d-repo-title-row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:22px;height:22px;color:var(--text-muted);"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+                            <h3 id="g3dDetailName"></h3>
+                            <span class="g3d-visibility-badge" id="g3dVisibilityBadge" data-i18n="g3d.public">Public</span>
+                        </div>
+                        <p id="g3dDetailDesc" style="color:var(--text-muted);margin:4px 0;font-size:13px;"></p>
+                        <div class="g3d-tags-row" id="g3dTagsRow"></div>
+                    </div>
+
+                    <div class="g3d-stats-bar">
+                        <div class="g3d-stat-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                            <strong id="g3dStatFiles">0</strong> <span data-i18n="g3d.files">files</span>
+                        </div>
+                        <div class="g3d-stat-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            <strong id="g3dStatCommits">0</strong> <span data-i18n="g3d.commits">commits</span>
+                        </div>
+                        <div class="g3d-stat-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="6" y1="3" x2="6" y2="15"/><circle cx="18" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M18 9a9 9 0 01-9 9"/></svg>
+                            <strong id="g3dStatBranch">main</strong>
+                        </div>
+                        <div class="g3d-stat-item" id="g3dStatUpdated">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                            <span data-i18n="g3d.updated_at">Updated at</span> <span></span>
+                        </div>
+                    </div>
+
+                    <div class="g3d-detail-body">
+                        <div class="g3d-col g3d-col-main">
+                            <div class="g3d-section-title" data-i18n="g3d.latest_files">Latest Files</div>
+                            <div class="g3d-file-list" id="g3dFileList"></div>
+
+                            <div class="g3d-section-title" style="margin-top:20px;" data-i18n="g3d.readme">README</div>
+                            <div class="g3d-readme-area" id="g3dReadmeArea">
+                                <div class="g3d-readme-content" id="g3dReadmeContent" style="display:none;"></div>
+                                <div class="g3d-readme-edit" id="g3dReadmeEdit" style="display:none;">
+                                    <textarea class="form-input" id="g3dReadmeInput" rows="10" placeholder="Write project description here...&#10;&#10;Supported formats:&#10;- Lists&#10;1. Numbered&#10;**Bold** *Italic*"></textarea>
+                                    <div style="display:flex;gap:8px;margin-top:8px;">
+                                        <button class="btn btn-primary btn-sm" onclick="manager._g3dSaveReadme()" data-i18n="g3d.save">Save</button>
+                                        <button class="btn btn-outline btn-sm" onclick="manager._g3dCancelReadme()" data-i18n="g3d.cancel">Cancel</button>
+                                    </div>
+                                </div>
+                                <div class="g3d-readme-empty" id="g3dReadmeEmpty">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:32px;height:32px;color:var(--text-muted);"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+                                    <p data-i18n="g3d.no_readme">No README yet</p>
+                                    <button class="btn btn-outline btn-sm" onclick="manager._g3dEditReadme()" data-i18n="g3d.add_readme">Add README</button>
+                                </div>
+                            </div>
+
+                            <div class="g3d-section-title" style="margin-top:20px;" data-i18n="g3d.assembly_info">Assembly Info</div>
+                            <div class="g3d-assembly-area" id="g3dAssemblyArea">
+                                <div class="g3d-assembly-info" id="g3dAssemblyInfo" style="display:none;"></div>
+                                <div class="g3d-assembly-empty" id="g3dAssemblyEmpty">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:32px;height:32px;color:var(--text-muted);"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                                    <p data-i18n="g3d.no_assembly">No assembly info yet</p>
+                                    <button class="btn btn-outline btn-sm" onclick="manager._g3dEditAssembly()" data-i18n="g3d.add_assembly">Add Assembly Info</button>
+                                </div>
+                                <div class="g3d-assembly-edit" id="g3dAssemblyEdit" style="display:none;">
+                                    <div class="form-group">
+                                        <label data-i18n="g3d.assembly_name">Assembly Name</label>
+                                        <input type="text" class="form-input" id="g3dAssemblyName" placeholder="e.g.: Chassis Assembly">
+                                    </div>
+                                    <div class="form-group">
+                                        <label data-i18n="g3d.part_count">Part Count</label>
+                                        <input type="number" class="form-input" id="g3dAssemblyPartCount" min="0" value="0">
+                                    </div>
+                                    <div class="form-group">
+                                        <label data-i18n="g3d.parts_list">Parts List (one per line)</label>
+                                        <textarea class="form-input" id="g3dAssemblyParts" rows="4" placeholder="Left plate&#10;Right plate&#10;Bottom plate&#10;Top plate"></textarea>
+                                    </div>
+                                    <div class="form-group">
+                                        <label data-i18n="g3d.notes">Notes</label>
+                                        <textarea class="form-input" id="g3dAssemblyNotes" rows="3" placeholder="Assembly notes, printing suggestions..."></textarea>
+                                    </div>
+                                    <div style="display:flex;gap:8px;">
+                                        <button class="btn btn-primary btn-sm" onclick="manager._g3dSaveAssembly()" data-i18n="g3d.save">Save</button>
+                                        <button class="btn btn-outline btn-sm" onclick="manager._g3dCancelAssembly()" data-i18n="g3d.cancel">Cancel</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="g3d-col g3d-col-side">
+                            <div class="g3d-section-title" data-i18n="g3d.staging_area">Staging Area</div>
+                            <div class="g3d-staging-area">
+                                <div class="g3d-staging-upload" onclick="manager.g3dTriggerUpload()">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="24" height="24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                                    <span data-i18n="g3d.staging_hint">Drag & drop or click to upload files</span>
+                                    <span style="font-size:11px;color:var(--text-muted);" data-i18n="g3d.staging_formats">Supports .stl .3mf .step .gcode .f3d .scad .sldprt .sldasm</span>
+                                </div>
+                                <input type="file" id="g3dFileInput" style="display:none;" accept=".stl,.3mf,.step,.stp,.gcode,.gcode.3mf,.f3d,.scad,.obj,.amf,.glb,.gltf,.sldprt,.sldasm" multiple onchange="manager.g3dHandleFileUpload(event)">
+                                <div class="g3d-staging-files" id="g3dStagingFiles"></div>
+                                <div class="g3d-staging-actions" id="g3dStagingActions" style="display:none;">
+                                    <input type="text" class="form-input" id="g3dCommitMessage" data-i18n-placeholder="g3d.commit_message" placeholder="Commit message..." style="flex:1;">
+                                    <button class="btn btn-outline btn-sm" onclick="manager.g3dClearStaging()" data-i18n="g3d.clear">Clear</button>
+                                    <button class="btn btn-primary btn-sm" onclick="manager.g3dCommit()" data-i18n="g3d.commit">Commit</button>
+                                </div>
+                            </div>
+
+                            <div class="g3d-section-title g3d-section-collapsible" style="margin-top:20px;" onclick="manager.toggleG3DCommits()">
+                                <svg class="g3d-section-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                                <span data-i18n="g3d.commit_history">Commit History</span>
+                                <span class="g3d-commit-count" id="g3dCommitCount"></span>
+                            </div>
+                            <div class="g3d-commit-list" id="g3dCommitList"></div>
+                        </div>
+                    </div>
+
+                    <div class="g3d-merge-overlay" id="g3dMergeOverlay" style="display:none;">
+                        <div class="g3d-merge-dialog">
+                            <div class="g3d-merge-header">
+                                <h3 data-i18n="g3d.merge_request">Merge Request</h3>
+                                <button class="g3d-merge-close" onclick="manager._g3dCloseMergeDialog()">&times;</button>
+                            </div>
+                            <div class="g3d-merge-body">
+                                <div class="form-group">
+                                    <label data-i18n="g3d.select_source">Select Source Project (Fork)</label>
+                                    <select class="form-input" id="g3dMergeSource">
+                                        <option value="" data-i18n="g3d.select_fork">-- Select Fork Project --</option>
+                                    </select>
+                                </div>
+                                <div class="g3d-merge-diff" id="g3dMergeDiff"></div>
+                                <div class="form-group" id="g3dMergeMsgGroup" style="display:none;">
+                                    <label data-i18n="g3d.merge_message">Merge Message</label>
+                                    <input type="text" class="form-input" id="g3dMergeMessage" data-i18n-placeholder="g3d.merge_placeholder" placeholder="Describe the merge content...">
+                                </div>
+                            </div>
+                            <div class="g3d-merge-footer">
+                                <button class="btn btn-outline btn-sm" onclick="manager._g3dCloseMergeDialog()" data-i18n="g3d.cancel">Cancel</button>
+                                <button class="btn btn-primary btn-sm" id="g3dMergeExecuteBtn" onclick="manager._g3dDoMerge()" style="display:none;" data-i18n="g3d.execute_merge">Execute Merge</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Settings View -->
+            <section id="inspectView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="inspect.title">Print Inspection</h2>
+                    <p class="page-subtitle" data-i18n="inspect.subtitle">Real-time print anomaly detection based on CV model</p>
+                </header>
+                <div class="inspect-page-layout">
+                    <div class="inspect-page-left">
+                        <div class="inspect-page-card">
+                            <h3 data-i18n="inspect.select_printer">Select Printer</h3>
+                            <div class="form-group">
+                                <select class="form-input" id="inspectPrinterSelect" onchange="manager.onInspectPrinterChange()">
+                                    <option value="" data-i18n="inspect.select_printer_placeholder">-- Select Printer --</option>
+                                </select>
+                            </div>
+                            <div class="inspect-source-tabs">
+                                <button class="inspect-tab active" data-tab="snapshot" onclick="manager.switchInspectTab('snapshot')" data-i18n="inspect.live_snapshot">Live Snapshot</button>
+                                <button class="inspect-tab" data-tab="upload" onclick="manager.switchInspectTab('upload')" data-i18n="inspect.upload_image">Upload Image</button>
+                            </div>
+                            <div class="inspect-source-panel" id="inspectSnapshotPanel">
+                                <button class="btn btn-primary btn-block" id="btnInspectCapture" onclick="manager.inspectPageCapture()" disabled>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg>
+                                    <span data-i18n="inspect.capture_inspect">Capture & Inspect</span>
+                                </button>
+                                <div class="inspect-snapshot-preview" id="inspectSnapshotPreview">
+                                    <span class="inspect-preview-placeholder" data-i18n="inspect.capture_hint">Click button above to capture snapshot</span>
+                                </div>
+                            </div>
+                            <div class="inspect-source-panel" id="inspectUploadPanel" style="display:none;">
+                                <label class="inspect-upload-zone" id="inspectUploadZone">
+                                    <input type="file" accept="image/*" id="inspectFileInput" style="display:none;">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:32px;height:32px;margin-bottom:8px;"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                                    <span data-i18n="inspect.upload_hint">Click or drag to upload image</span>
+                                    <span class="inspect-upload-hint" data-i18n="inspect.upload_formats">Supports JPG / PNG</span>
+                                </label>
+                                <div class="inspect-snapshot-preview" id="inspectUploadPreview">
+                                    <span class="inspect-preview-placeholder" data-i18n="inspect.upload_preview">Preview after image upload</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="inspect-page-right">
+                        <div class="inspect-page-card">
+                            <h3 data-i18n="inspect.result">Inspection Result</h3>
+                            <div class="inspect-page-result" id="inspectPageResult">
+                                <div class="inspect-page-result-empty">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:40px;height:40px;opacity:0.3;"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                                    <span data-i18n="inspect.waiting">Waiting for inspection...</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="inspect-page-card">
+                            <h3 data-i18n="inspect.history">History</h3>
+                            <div class="inspect-history" id="inspectHistory">
+                                <span class="inspect-history-empty" data-i18n="inspect.no_records">No records yet</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="hmsLibraryView" class="view">
+                <header class="page-header">
+                    <div>
+                        <h2 data-i18n="hms.title">HMS Library</h2>
+                        <p class="text-muted" style="margin:0;" data-i18n="hms.subtitle">Bambu Lab full series printer HMS error code database (551 entries total)</p>
+                    </div>
+                    <span class="page-header-badge" style="background:var(--yellow);">HMS</span>
+                </header>
+                <div class="hms-search-bar">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;color:var(--text-muted);">
+                        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                    <input type="text" class="hms-search-input" id="hmsSearch" data-i18n-placeholder="hms.search_placeholder" placeholder="Search HMS code, description or printer model..." oninput="manager.onHmsSearch()">
+                    <span class="hms-search-count" id="hmsSearchCount">551 entries</span>
+                </div>
+                <div class="hms-table-wrap">
+                    <table class="hms-table">
+                        <thead>
+                            <tr>
+                                <th class="hms-col-code" data-i18n="hms.code">HMS Code</th>
+                                <th class="hms-col-desc" data-i18n="hms.description">Description</th>
+                                <th class="hms-col-printers" data-i18n="hms.models">Applicable Models</th>
+                                <th class="hms-col-link" data-i18n="hms.wiki">Wiki</th>
+                            </tr>
+                        </thead>
+                        <tbody id="hmsTableBody">
+                            <tr><td colspan="4" class="text-muted" style="text-align:center;padding:40px;" data-i18n="hms.loading">Loading...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <section id="settingsView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="settings.title">Settings</h2>
+                </header>
+                <div class="settings-container">
+                    <div class="settings-card">
+                        <h3 data-i18n="settings.app_settings">Application Settings</h3>
+                        <div class="form-group">
+                            <label data-i18n="settings.language">Language</label>
+                            <select class="form-input" id="settingLanguage" onchange="toggleLang()">
+                                <option value="en" data-i18n="settings.lang_en">English</option>
+                                <option value="zh" data-i18n="settings.lang_zh">中文</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="settings.theme">Theme</label>
+                            <select class="form-input" id="settingTheme" onchange="manager.setTheme(this.value)">
+                                <option value="auto" data-i18n="settings.theme_auto">Follow System</option>
+                                <option value="dark" data-i18n="settings.theme_dark">Dark Mode</option>
+                                <option value="light" data-i18n="settings.theme_light">Light Mode</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="settings.refresh_interval">Auto Refresh Interval (seconds)</label>
+                            <select class="form-input" id="settingRefreshInterval" onchange="manager.saveSetting('refreshInterval', this.value)">
+                                <option value="2" data-i18n="settings.sec_2">2 sec</option>
+                                <option value="5" selected data-i18n="settings.sec_5">5 sec</option>
+                                <option value="10" data-i18n="settings.sec_10">10 sec</option>
+                                <option value="30" data-i18n="settings.sec_30">30 sec</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="settings.inspect_interval">Print Inspection Interval (seconds)</label>
+                            <select class="form-input" id="settingInspectInterval" onchange="manager.saveSetting('inspectInterval', this.value)">
+                                <option value="0" data-i18n="settings.inspect_off">Auto inspection off</option>
+                                <option value="30" data-i18n="settings.sec_30">30 sec</option>
+                                <option value="60" selected data-i18n="settings.sec_60">60 sec</option>
+                                <option value="120" data-i18n="settings.min_2">2 min</option>
+                                <option value="300" data-i18n="settings.min_5">5 min</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="settings.temp_unit">Temperature Unit</label>
+                            <select class="form-input" id="settingTempUnit" onchange="manager.saveSetting('tempUnit', this.value)">
+                                <option value="celsius" selected data-i18n="settings.celsius">Celsius (°C)</option>
+                                <option value="fahrenheit" data-i18n="settings.fahrenheit">Fahrenheit (°F)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="settings.toast_duration">Toast Notification Duration (seconds)</label>
+                            <select class="form-input" id="settingToastDuration" onchange="manager.saveSetting('toastDuration', this.value)">
+                                <option value="2" data-i18n="settings.sec_2">2 sec</option>
+                                <option value="3" selected data-i18n="settings.sec_3">3 sec</option>
+                                <option value="5" data-i18n="settings.sec_5">5 sec</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="settings.filament_min_temp">Min unload/load temperature (°C): <span id="settingFilamentMinTempLabel">190</span></label>
+                            <div class="temp-control-input" style="max-width:260px;">
+                                <input type="range" id="settingFilamentMinTemp" min="190" max="300" value="190" oninput="manager.updateFilamentMinTempSetting()">
+                                <input type="number" id="settingFilamentMinTempInput" min="190" max="300" value="190" oninput="manager.updateFilamentMinTempSetting()">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-card">
+                        <h3 data-i18n="dash.ring_metric">Dashboard Ring Metric</h3>
+                        <p class="settings-desc" data-i18n="settings.ring_metric_desc">Select which metric to display on the Dashboard ring chart</p>
+                        <div class="form-group">
+                            <select class="form-input" id="settingRingMetric" onchange="manager.onRingMetricChange()">
+                                <option value="online_rate" data-i18n="dash.ring_online">Online Rate</option>
+                                <option value="completion_rate" data-i18n="dash.ring_completion">Completion Rate</option>
+                                <option value="queue_progress" data-i18n="dash.ring_queue_progress">Queue Progress</option>
+                                <option value="filament_health" data-i18n="dash.ring_filament_health">Filament Health</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="settings-card">
+                        <h3 data-i18n="tba.settings_title">The Blue Alliance</h3>
+                        <div class="form-group">
+                            <label data-i18n="tba.api_key">TBA API Key</label>
+                            <div style="display:flex;gap:8px;align-items:center;">
+                                <input type="password" class="form-input" id="tbaApiKeyInput" style="flex:1;" data-i18n-placeholder="tba.api_key_placeholder" placeholder="Enter your TBA API key">
+                                <button class="btn btn-primary btn-sm" onclick="manager.saveTBAConfig()" data-i18n="tba.api_key_save">Save</button>
+                            </div>
+                            <p class="settings-desc" style="margin-top:6px;font-size:12px;color:var(--text-muted);" data-i18n="tba.api_key_hint">Get your API key from <a href="https://www.thebluealliance.com/account" target="_blank">thebluealliance.com/account</a></p>
+                        </div>
+                    </div>
+
+                    <div class="settings-card">
+                        <h3 data-i18n="settings.diagnostics">Diagnostics</h3>
+                        <p class="settings-desc" data-i18n="settings.diagnostics_desc">Test communication latency between server and printers</p>
+                        <div class="diagnostics-grid">
+                            <div class="diag-card">
+                                <div class="diag-card-header">
+                                    <div class="diag-card-icon" style="background:rgba(59,130,246,0.12);color:var(--accent-blue);">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px;"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+                                    </div>
+                                    <div>
+                                        <h4 data-i18n="settings.server_latency">Server Latency Test</h4>
+                                        <div class="diag-card-subtitle" data-i18n="settings.server_latency_desc">Test round-trip latency from browser to server</div>
+                                    </div>
+                                </div>
+                                <div class="diag-result" id="serverPingResult">
+                                    <span class="diag-value">--</span>
+                                    <span class="diag-unit">ms</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm diag-btn" onclick="manager.runServerPing()" id="serverPingBtn">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                    <span data-i18n="settings.start_test">Start Test</span>
+                                </button>
+                            </div>
+                            <div class="diag-card">
+                                <div class="diag-card-header">
+                                    <div class="diag-card-icon" style="background:rgba(16,185,129,0.12);color:var(--green);">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px;"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                                    </div>
+                                    <div>
+                                        <h4 data-i18n="settings.printer_latency">Printer Latency Test</h4>
+                                        <div class="diag-card-subtitle" data-i18n="settings.printer_latency_desc">Test MQTT latency from server to printer</div>
+                                    </div>
+                                </div>
+                                <div class="form-group diag-printer-select">
+                                    <select class="form-input" id="diagPrinterSelect">
+                                        <option value="" data-i18n="file_manager.select_printer">Select printer...</option>
+                                    </select>
+                                </div>
+                                <div class="diag-result" id="printerPingResult">
+                                    <span class="diag-value">--</span>
+                                    <span class="diag-unit">ms</span>
+                                </div>
+                                <button class="btn btn-primary btn-sm diag-btn" onclick="manager.runPrinterPing()" id="printerPingBtn">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                    <span data-i18n="settings.start_test">Start Test</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="settings-card">
+                        <h3 data-i18n="settings.sd_export">SD Card Export</h3>
+                        <p class="settings-desc" data-i18n="settings.sd_export_desc">Set target folder path when exporting files to SD card</p>
+                        <div class="form-group">
+                            <label data-i18n="settings.export_path">Export Target Path</label>
+                            <div class="export-path-input">
+                                <input type="text" class="form-input" id="exportPathSetting" placeholder="XplorePrint" value="XplorePrint">
+                                <button class="btn btn-sm btn-outline" onclick="manager.saveExportPathSetting()" data-i18n="queue.save_config">Save</button>
+                            </div>
+                            <span class="form-hint" data-i18n="settings.export_hint">Files will be exported to SD card:\<this path>\. Leave empty to export to SD card root directory</span>
+                        </div>
+                    </div>
+
+                    <div class="settings-card">
+                        <h3 data-i18n="settings.system_logs">System Logs</h3>
+                        <p class="settings-desc" data-i18n="settings.system_logs_desc">View recent logs or export full log file for debugging</p>
+                        <div class="log-actions">
+                            <button class="btn btn-outline btn-sm" onclick="manager.viewLogs()">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                                <span data-i18n="settings.view_logs">View Recent Logs</span>
+                            </button>
+                            <button class="btn btn-primary btn-sm" onclick="manager.downloadLogs()">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                                <span data-i18n="settings.export_log">Export Log File</span>
+                            </button>
+                            <button class="btn btn-danger btn-sm" onclick="manager.clearLogs()">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6m3 0V4a2 2 0 012-2h4a2 2 0 012 2v2"/></svg>
+                                <span data-i18n="settings.clear_logs">Clear Logs</span>
+                            </button>
+                        </div>
+                        <div class="log-viewer" id="logViewer" style="display:none;margin-top:12px;">
+                            <div class="log-viewer-header">
+                                <span id="logViewerStats"></span>
+                                <button class="btn btn-sm btn-outline" onclick="document.getElementById('logViewer').style.display='none'" data-i18n="settings.close">Close</button>
+                            </div>
+                            <pre class="log-viewer-content" id="logViewerContent"></pre>
+                        </div>
+                    </div>
+
+                    <div class="settings-card">
+                        <h3 data-i18n="settings.cv_model">CV Inspection Model</h3>
+                        <p class="settings-desc" data-i18n="settings.cv_desc">Test network latency with print inspection CV model (localhost:5001)</p>
+                        <div class="latency-row">
+                            <button class="btn btn-sm btn-outline" onclick="manager.testCVLatency()" data-i18n="settings.test_latency">Test Latency</button>
+                            <div id="cvLatencyResult" class="latency-display">
+                                <span class="latency-idle" data-i18n="settings.waiting_test">Waiting for test...</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="settings-card">
+                        <h3 data-i18n="settings.team_info">Team Info</h3>
+                        <div class="team-info-markdown" id="teamInfoMarkdown">
+                            <div class="loading-placeholder">Loading...</div>
+                        </div>
+                    </div>
+                    <div class="settings-card">
+                        <h3 data-i18n="settings.about">About XplorePrint</h3>
+                        <p class="about-text" data-i18n="settings.about_text">
+                            XplorePrint is a 3D printer management software developed for FRC Team 11019 Xplore.
+                            It supports Bambu Lab series printers with real-time monitoring and control via LAN MQTT protocol.
+                        </p>
+                        <div class="version-info">
+                            <span data-i18n="settings.version">Version</span> 1.1.0
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Competition Tools View -->
+            <section id="competitionView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="comp_tools.title">Competition Tools</h2>
+                    <span class="page-header-badge">FRC Competition</span>
+                </header>
+                <div class="competition-grid">
+                    <!-- SD Card Export -->
+                    <div class="comp-card">
+                        <div class="comp-card-header">
+                            <div class="comp-card-icon" style="background:rgba(245,158,11,0.12);color:var(--amber);">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px;">
+                                    <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                                    <polyline points="7 10 12 15 17 10"/>
+                                    <line x1="12" y1="15" x2="12" y2="3"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 data-i18n="comp_tools.sd_export">SD Card Export</h3>
+                                <p class="comp-card-desc" data-i18n="comp_tools.sd_desc">Quickly flash GCode files to SD card for venue without network</p>
+                            </div>
+                        </div>
+                        <div class="comp-card-body">
+                            <div class="form-group">
+                                <label data-i18n="comp_tools.target_sd">Target SD Card</label>
+                                <div class="sd-drive-selector">
+                                    <select class="form-input" id="compDriveSelect">
+                                        <option value="" data-i18n="comp_tools.detecting">Detecting SD card...</option>
+                                    </select>
+                                    <button class="btn btn-sm btn-outline" onclick="manager.refreshDrives()" title="Refresh">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polyline points="23 4 23 10 17 10"/><path d="M20.49 15a9 9 0 11-2.12-9.36L23 10"/></svg>
+                                    </button>
+                                </div>
+                                <div class="sd-drive-info" id="compDriveInfo" style="display:none;"></div>
+                            </div>
+                            <div class="form-group">
+                                <label data-i18n="comp_tools.select_files">Select Files to Export</label>
+                                <div class="comp-file-list" id="compFileList">
+                                    <span class="text-muted" data-i18n="misc.loading">Loading...</span>
+                                </div>
+                            </div>
+                            <div class="comp-export-actions">
+                                <button class="btn btn-outline btn-sm" onclick="manager.toggleAllCompFiles()" data-i18n="comp_tools.select_all">Select All / Deselect</button>
+                                <button class="btn btn-primary btn-sm" id="compExportBtn" onclick="manager.exportToSD()" disabled>
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                                    <span data-i18n="comp_tools.export_sd">Export to SD Card</span>
+                                </button>
+                            </div>
+                            <div class="comp-export-result" id="compExportResult" style="display:none;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Health Check -->
+                    <div class="comp-card">
+                        <div class="comp-card-header">
+                            <div class="comp-card-icon" style="background:rgba(16,185,129,0.12);color:var(--green);">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px;">
+                                    <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/>
+                                    <polyline points="22 4 12 14.01 9 11.01"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 data-i18n="comp_tools.health_check">Pre-Competition Check</h3>
+                                <p class="comp-card-desc" data-i18n="comp_tools.health_desc">Quick check printer status and file readiness before competition</p>
+                            </div>
+                        </div>
+                        <div class="comp-card-body">
+                            <button class="btn btn-primary btn-sm" onclick="manager.runHealthCheck()" id="compHealthBtn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                                <span data-i18n="comp_tools.start_check">Start Check</span>
+                            </button>
+                            <div class="comp-health-result" id="compHealthResult">
+                                <span class="text-muted" data-i18n="comp_tools.check_hint">Click button to start checking...</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Competition Checklist -->
+                    <div class="comp-card comp-card-full">
+                        <div class="comp-card-header">
+                            <div class="comp-card-icon" style="background:rgba(59,130,246,0.12);color:var(--accent-blue);">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px;">
+                                    <line x1="8" y1="6" x2="21" y2="6"/>
+                                    <line x1="8" y1="12" x2="21" y2="12"/>
+                                    <line x1="8" y1="18" x2="21" y2="18"/>
+                                    <line x1="3" y1="6" x2="3.01" y2="6"/>
+                                    <line x1="3" y1="12" x2="3.01" y2="12"/>
+                                    <line x1="3" y1="18" x2="3.01" y2="18"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 data-i18n="comp_tools.checklist">Venue Checklist</h3>
+                                <p class="comp-card-desc" data-i18n="comp_tools.checklist_desc">Pre-departure checklist to ensure all equipment and filaments are ready</p>
+                            </div>
+                        </div>
+                        <div class="comp-card-body">
+                            <div class="checklist" id="compChecklist">
+                                <label class="checklist-item"><input type="checkbox" onchange="manager.saveChecklist()"> <span data-i18n="comp_tools.check_printers">Printers packed and secured</span></label>
+                                <label class="checklist-item"><input type="checkbox" onchange="manager.saveChecklist()"> <span data-i18n="comp_tools.check_nozzles">Spare nozzles (0.4mm / 0.6mm)</span></label>
+                                <label class="checklist-item"><input type="checkbox" onchange="manager.saveChecklist()"> <span data-i18n="comp_tools.check_filaments">PLA / PETG / TPU filaments (2+ rolls each)</span></label>
+                                <label class="checklist-item"><input type="checkbox" onchange="manager.saveChecklist()"> <span data-i18n="comp_tools.check_sd">SD card exported with required GCode files</span></label>
+                                <label class="checklist-item"><input type="checkbox" onchange="manager.saveChecklist()"> <span data-i18n="comp_tools.check_laptop">Laptop + charger</span></label>
+                                <label class="checklist-item"><input type="checkbox" onchange="manager.saveChecklist()"> <span data-i18n="comp_tools.check_glue">Glue stick / spray adhesive / spatula / pliers</span></label>
+                                <label class="checklist-item"><input type="checkbox" onchange="manager.saveChecklist()"> <span data-i18n="comp_tools.check_ptfe">Spare PTFE tube + connectors</span></label>
+                                <label class="checklist-item"><input type="checkbox" onchange="manager.saveChecklist()"> <span data-i18n="comp_tools.check_power">Power cable + extension cord</span></label>
+                                <label class="checklist-item"><input type="checkbox" onchange="manager.saveChecklist()"> <span data-i18n="comp_tools.check_network">Network switch + ethernet cables</span></label>
+                                <label class="checklist-item"><input type="checkbox" onchange="manager.saveChecklist()"> <span data-i18n="comp_tools.check_spare">Spare parts (hotend, fans, belts)</span></label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Toolbox View -->
+            <section id="toolboxView" class="view">
+                <header class="page-header">
+                    <div>
+                        <h2 data-i18n="toolbox.title">Toolbox</h2>
+                        <div class="toolbox-breadcrumb" id="toolboxBreadcrumb">
+                            <span class="breadcrumb-item current" data-path="/" onclick="manager.enterToolboxFolder('/')" data-i18n="toolbox.root">Root</span>
+                        </div>
+                    </div>
+                    <span class="page-header-badge" style="background:var(--green);">Wiki & Tools</span>
+                </header>
+                <div class="toolbox-search-bar">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:16px;height:16px;color:var(--text-muted);">
+                        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                    </svg>
+                    <input type="text" class="toolbox-search-input" id="toolboxSearch" placeholder="Search folders or links..." oninput="manager.onToolboxSearch()">
+                </div>
+                <div class="toolbox-actions">
+                    <button class="btn btn-outline btn-sm" onclick="manager.createToolboxFolder()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><path d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2V5a2 2 0 012-2h5l2 3h9a2 2 0 012 2z"/></svg>
+                        <span data-i18n="toolbox.new_folder">New Folder</span>
+                    </button>
+                    <button class="btn btn-primary btn-sm" onclick="manager.openAddToolboxLinkModal()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        <span data-i18n="toolbox.add_link">Add Link</span>
+                    </button>
+                </div>
+                <div class="toolbox-grid" id="toolboxGrid">
+                    <span class="text-muted" data-i18n="toolbox.loading">Loading...</span>
+                </div>
+            </section>
+
+            <!-- Agent Knowledge Base View -->
+            <section id="kbView" class="view">
+                <header class="page-header">
+                    <h2 data-i18n="kb.title">Agent Knowledge Base</h2>
+                    <div style="display:flex;gap:8px;align-items:center;">
+                        <div class="kb-stats" id="kbStats"></div>
+                        <button class="btn btn-outline btn-sm" onclick="manager.exportKnowledgeBase()" title="Export" data-i18n="kb.export_btn">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            Export
+                        </button>
+                    </div>
+                </header>
+
+                <!-- Upload Zone -->
+                <div class="kb-upload-zone" id="kbUploadZone">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:32px;height:32px;">
+                        <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/>
+                        <polyline points="17 8 12 3 7 8"/>
+                        <line x1="12" y1="3" x2="12" y2="15"/>
+                    </svg>
+                    <p data-i18n="kb.upload_hint">Drag & drop PDF/TXT files here, or click to upload</p>
+                    <input type="file" id="kbFileInput" accept=".pdf,.txt" multiple style="display:none;">
+                </div>
+
+                <!-- Upload Progress -->
+                <div class="kb-progress-area" id="kbProgressArea"></div>
+
+                <!-- File List -->
+                <div class="kb-file-list" id="kbFileList"></div>
+
+                <!-- Query Area -->
+                <div class="kb-query-area">
+                    <div class="kb-query-input-row">
+                        <input type="text" class="kb-query-input" id="kbQueryInput" placeholder="Ask a question to search the knowledge base..." data-i18n-placeholder="kb.query_placeholder">
+                        <button class="btn btn-primary btn-sm" onclick="manager.queryKnowledgeBase()" data-i18n="kb.query_btn">Search</button>
+                    </div>
+                    <div class="kb-results" id="kbResults"></div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Add Toolbox Link Modal -->
+    <div class="modal-overlay" id="toolboxLinkModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 data-i18n="modal.add_link">Add Link</h3>
+                <button class="modal-close" onclick="closeToolboxLinkModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <form id="toolboxLinkForm" onsubmit="manager.addToolboxLink(event)">
+                <div class="form-group">
+                    <label data-i18n="modal.name">Name *</label>
+                    <input type="text" class="form-input" id="toolboxLinkName" placeholder="e.g.: Bambu Wiki - X1" required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.url">URL *</label>
+                    <input type="url" class="form-input" id="toolboxLinkUrl" placeholder="https://..." required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.save_to_folder">Save to Folder</label>
+                    <input type="text" class="form-input" id="toolboxLinkFolder" readonly value="/">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" onclick="closeToolboxLinkModal()" data-i18n="modal.cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="modal.add">Add</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Add Printer Modal -->
+    <div class="modal-overlay" id="addPrinterModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 data-i18n="modal.add_printer">Add Printer</h3>
+                <button class="modal-close" onclick="closeAddPrinterModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <form id="addPrinterForm" onsubmit="addPrinter(event)">
+                <div class="form-group">
+                    <label data-i18n="modal.printer_name">Printer Name *</label>
+                    <input type="text" class="form-input" id="printerName" placeholder="e.g.: X1C #1" required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.ip_address">IP Address *</label>
+                    <input type="text" class="form-input" id="printerIP" placeholder="e.g.: 192.168.1.100" required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.access_code">Access Code *</label>
+                    <input type="password" class="form-input" id="printerCode" placeholder="Access code from printer screen" required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.serial_number">Serial Number</label>
+                    <input type="text" class="form-input" id="printerSerial" placeholder="e.g.: 123456789">
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.printer_model">Printer Model</label>
+                    <select class="form-input" id="printerModel">
+                        <option value="Unknown" data-i18n="modal.auto_detect">Auto Detect</option>
+                        <option value="X1 Carbon">X1 Carbon</option>
+                        <option value="X1">X1</option>
+                        <option value="P1S">P1S</option>
+                        <option value="P1S Combo">P1S Combo</option>
+                        <option value="P1P">P1P</option>
+                        <option value="P2S">P2S</option>
+                        <option value="A1">A1</option>
+                        <option value="A1 Mini">A1 Mini</option>
+                        <option value="H2D">H2D</option>
+                        <option value="H2S">H2S</option>
+                        <option value="H2C">H2C</option>
+                        <option value="X2D">X2D</option>
+                        <option value="A2L">A2L</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label" style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+                        <input type="checkbox" id="printerRawMode" style="width:auto;">
+                        <span data-i18n="modal.force_raw_mode">Force Raw MQTT Mode (for unsupported models)</span>
+                    </label>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" onclick="closeAddPrinterModal()" data-i18n="modal.cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="modal.add_printer">Add Printer</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Queue Modal -->
+    <div class="modal-overlay" id="queueModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 data-i18n="modal.add_task">Add Print Task</h3>
+                <button class="modal-close" onclick="closeQueueModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <form id="queueForm" onsubmit="addQueueItem(event)">
+                <div class="form-group">
+                    <label data-i18n="modal.printer">Printer *</label>
+                    <select class="form-input" id="queuePrinter" required onchange="manager.onQueuePrinterChange()"></select>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.file_source">Model File Source</label>
+                    <div class="queue-file-source">
+                        <div class="queue-file-upload">
+                            <div class="queue-upload-zone" id="queueUploadZone" onclick="document.getElementById('queueFileInput').click()">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:20px;height:20px;"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                                <span data-i18n="modal.upload_gcode">Click to upload .gcode / .3mf file</span>
+                            </div>
+                            <input type="file" id="queueFileInput" accept=".gcode,.3mf,.gcode.3mf" style="display:none;" onchange="manager.onQueueFileSelected()">
+                            <div class="queue-file-info" id="queueFileInfo" style="display:none;"></div>
+                            <button type="button" class="btn btn-sm btn-outline" id="gcodeAnalyzeBtn" style="display:none;margin-top:8px;" onclick="manager.analyzeGcodeNow()">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polyline points="20 6 9 17 4 12"/></svg>
+                                <span data-i18n="modal.parse_gcode">Parse G-code</span>
+                            </button>
+                        </div>
+                        <div class="queue-file-or" data-i18n="modal.or">or</div>
+                        <div class="queue-file-dropdown">
+                            <select class="form-input" id="queueFileSelect" onchange="manager.onQueueFileSelectChange()">
+                                <option value="" data-i18n="modal.select_existing">Select existing file from printer...</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.file_name">File Name *</label>
+                    <input type="text" class="form-input" id="queueFileName" placeholder="e.g.: chassis_plate_v2.3mf" required>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.material">Material</label>
+                    <select class="form-input" id="queueMaterial">
+                        <option value="PLA">PLA</option>
+                        <option value="PETG">PETG</option>
+                        <option value="ABS">ABS</option>
+                        <option value="ASA">ASA</option>
+                        <option value="TPU">TPU</option>
+                        <option value="PC">PC</option>
+                        <option value="PA">PA</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.est_time">Estimated Time (minutes)</label>
+                    <input type="number" class="form-input" id="queueTime" placeholder="0" min="0">
+                </div>
+                <div class="gcode-analysis" id="gcodeAnalysis" style="display:none;">
+                    <div class="gcode-analysis-header">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:14px;height:14px;"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span data-i18n="modal.gcode_analysis">G-code Analysis Results</span>
+                    </div>
+                    <div class="gcode-analysis-grid">
+                        <div class="gcode-analysis-item">
+                            <span class="gcode-analysis-label" data-i18n="modal.slicer_time">Slicer Estimated Time</span>
+                            <span class="gcode-analysis-value" id="gaSlicerTime">--</span>
+                        </div>
+                        <div class="gcode-analysis-item">
+                            <span class="gcode-analysis-label" data-i18n="modal.material_usage">Material Usage</span>
+                            <span class="gcode-analysis-value" id="gaMaterial">--</span>
+                        </div>
+                        <div class="gcode-analysis-item">
+                            <span class="gcode-analysis-label" data-i18n="modal.material_length">Material Length</span>
+                            <span class="gcode-analysis-value" id="gaLength">--</span>
+                        </div>
+                        <div class="gcode-analysis-item">
+                            <span class="gcode-analysis-label" data-i18n="modal.layers">Layers</span>
+                            <span class="gcode-analysis-value" id="gaLayers">--</span>
+                        </div>
+                        <div class="gcode-analysis-item">
+                            <span class="gcode-analysis-label" data-i18n="modal.model_size">Model Size</span>
+                            <span class="gcode-analysis-value" id="gaBbox">--</span>
+                        </div>
+                        <div class="gcode-analysis-item">
+                            <span class="gcode-analysis-label" data-i18n="modal.print_lines">Print Lines</span>
+                            <span class="gcode-analysis-value" id="gaLines">--</span>
+                        </div>
+                        <div class="gcode-analysis-item">
+                            <span class="gcode-analysis-label" data-i18n="modal.total_lines">Total Lines</span>
+                            <span class="gcode-analysis-value" id="gaTotalLines">--</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.priority">Priority</label>
+                    <select class="form-input" id="queuePriority">
+                        <option value="0" data-i18n="modal.normal">Normal</option>
+                        <option value="1" data-i18n="modal.high">High</option>
+                        <option value="2" data-i18n="modal.urgent">Urgent</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.notes">Notes</label>
+                    <input type="text" class="form-input" id="queueNotes" data-i18n-placeholder="modal.optional_notes" placeholder="Optional notes">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-i18n="modal.robot">Robot</label>
+                        <select class="form-input" id="queueRobotId">
+                            <option value="" data-i18n="modal.unassigned">Unassigned</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="modal.subsystem">Subsystem</label>
+                        <select class="form-input" id="queueSubsystem">
+                            <option value="" data-i18n="modal.uncategorized">Uncategorized</option>
+                            <option value="Drivetrain">Drivetrain</option>
+                            <option value="Intake">Intake</option>
+                            <option value="Shooter">Shooter</option>
+                            <option value="Climber">Climber</option>
+                            <option value="Elevator">Elevator</option>
+                            <option value="Arm">Arm</option>
+                            <option value="Bumper">Bumper</option>
+                            <option value="Electronics">Electronics</option>
+                            <option value="Pneumatics">Pneumatics</option>
+                            <option value="Structure">Structure</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.assigned_member">Assigned Member</label>
+                    <input type="text" class="form-input" id="queueAssignedTo" data-i18n-placeholder="modal.member_name" placeholder="Member name">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" onclick="closeQueueModal()" data-i18n="modal.cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="modal.add_to_queue">Add to Queue</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- AMS Mapping Modal -->
+    <div class="modal-overlay" id="amsMappingModal">
+        <div class="modal" style="width:500px;">
+            <div class="modal-header">
+                <h3 data-i18n="modal.start_print">Start Print</h3>
+                <button class="modal-close" onclick="closeAmsMappingModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <div class="ams-mapping-body">
+                <div class="form-group">
+                    <label data-i18n="modal.file_name_label">File Name</label>
+                    <div class="ams-filename" id="amsFilename">—</div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.plate_number">Plate Number</label>
+                    <input type="number" class="form-input" id="amsPlateNumber" value="1" min="1" style="width:100px;">
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.ams_mapping">AMS Filament Mapping</label>
+                    <div class="ams-mapping-trays" id="amsMappingTrays"></div>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="amsUseAms" checked> <span data-i18n="modal.use_ams">Use AMS auto feed</span>
+                    </label>
+                </div>
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="amsFlowCalibration" checked> <span data-i18n="modal.flow_calibration">Auto flow calibration</span>
+                    </label>
+                </div>
+            </div>
+            <div class="modal-actions">
+                <button type="button" class="btn btn-outline" onclick="closeAmsMappingModal()" data-i18n="modal.cancel">Cancel</button>
+                <button type="button" class="btn btn-primary" id="amsConfirmBtn" onclick="manager.confirmStartPrint()" data-i18n="modal.start_print_btn">Start Print</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Filament Modal -->
+    <div class="modal-overlay" id="filamentModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 id="filamentModalTitle" data-i18n="modal.add_filament">Add Filament</h3>
+                <button class="modal-close" onclick="closeFilamentModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <form id="filamentForm" onsubmit="submitFilamentForm(event)">
+                <input type="hidden" id="filEditId" value="">
+                <div class="form-group" style="margin-bottom:12px;">
+                    <label data-i18n="modal.bambu_preset">Bambu Preset <span style="font-weight:400;color:var(--text-muted);" data-i18n="modal.preset_hint">— auto-fill after selection</span></label>
+                    <select class="form-input" id="filPreset" onchange="manager.onFilamentPresetChange()">
+                        <option value="" data-i18n="modal.manual_input">-- Manual input (no preset) --</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Material *</label>
+                        <select class="form-input" id="filMaterial" required>
+                            <option value="PLA">PLA</option>
+                            <option value="PLA Basic">PLA Basic</option>
+                            <option value="PLA Silk+">PLA Silk+</option>
+                            <option value="PLA Matte">PLA Matte</option>
+                            <option value="PLA Translucent">PLA Translucent</option>
+                            <option value="PLA Tough+">PLA Tough+</option>
+                            <option value="Pure PLA">Pure PLA</option>
+                            <option value="PLA Lite">PLA Lite</option>
+                            <option value="PLA-CF">PLA-CF</option>
+                            <option value="Glow PLA">Glow PLA</option>
+                            <option value="Metal-filled PLA">Metal-filled PLA</option>
+                            <option value="Magnetic PLA">Magnetic PLA</option>
+                            <option value="Fluorescent PLA">Fluorescent PLA</option>
+                            <option value="PETG">PETG</option>
+                            <option value="PETG HF">PETG HF</option>
+                            <option value="PETG-CF">PETG-CF</option>
+                            <option value="ABS">ABS</option>
+                            <option value="ABS-GF">ABS-GF</option>
+                            <option value="ASA">ASA</option>
+                            <option value="TPU">TPU</option>
+                            <option value="TPU 95A HF">TPU 95A HF</option>
+                            <option value="TPU 85A">TPU 85A</option>
+                            <option value="PC">PC</option>
+                            <option value="PA">PA</option>
+                            <option value="PA6">PA6</option>
+                            <option value="PA6-CF">PA6-CF</option>
+                            <option value="PA6-GF">PA6-GF</option>
+                            <option value="PAHT-CF">PAHT-CF</option>
+                            <option value="PPA-CF">PPA-CF</option>
+                            <option value="PPS-CF">PPS-CF</option>
+                            <option value="PVA">PVA</option>
+                            <option value="BVOH">BVOH</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="modal.brand">Brand</label>
+                        <input type="text" class="form-input" id="filBrand" placeholder="e.g.: Bambu Lab">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-i18n="modal.color_name">Color Name</label>
+                        <input type="text" class="form-input" id="filColorName" placeholder="e.g.: Dark Blue">
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="modal.color">Color</label>
+                        <input type="color" class="form-input color-input" id="filColor" value="#3B82F6">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-i18n="modal.total_weight">Total Weight (g) *</label>
+                        <input type="number" class="form-input" id="filWeight" value="1000" min="1" required>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="modal.spool_weight">Spool Weight (g)</label>
+                        <input type="number" class="form-input" id="filSpoolWeight" value="0" min="0">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-i18n="modal.price">Price (CNY)</label>
+                        <input type="number" class="form-input" id="filPrice" value="0" min="0" step="0.01">
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="filaments.threshold">Low Stock Threshold (g)</label>
+                        <input type="number" class="form-input" id="filThreshold" value="200" min="0">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-i18n="filaments.batch_number">Batch #</label>
+                        <input type="text" class="form-input" id="filBatch" placeholder="e.g.: 2026-07-A">
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="filaments.opened_date">Opened Date</label>
+                        <input type="date" class="form-input" id="filOpenedDate">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.notes">Notes</label>
+                    <input type="text" class="form-input" id="filNotes" data-i18n-placeholder="modal.optional" placeholder="Optional">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" onclick="closeFilamentModal()" data-i18n="modal.cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" id="filamentSubmitBtn" data-i18n="modal.add_filament">Add Filament</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Consumption Modal -->
+    <div class="modal-overlay" id="consumptionModal">
+        <div class="modal" style="width:400px;">
+            <div class="modal-header">
+                <h3 data-i18n="filaments.set_consumption_title">Set Manual Consumption</h3>
+                <button class="modal-close" onclick="closeConsumptionModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <form onsubmit="submitConsumptionForm(event)">
+                <input type="hidden" id="consumptionFilamentId" value="">
+                <div class="form-group" style="margin-bottom:12px;">
+                    <label data-i18n="filaments.filament_label">Filament</label>
+                    <div id="consumptionFilamentName" style="padding:8px 0;font-weight:600;color:var(--text-primary);"></div>
+                </div>
+                <div class="form-group" style="margin-bottom:12px;">
+                    <label data-i18n="filaments.current_remaining">Current Remaining</label>
+                    <div id="consumptionCurrentWeight" style="padding:8px 0;color:var(--text-muted);"></div>
+                </div>
+                <div class="form-group" style="margin-bottom:16px;">
+                    <label data-i18n="filaments.new_remaining">New Remaining Weight (g)</label>
+                    <input type="number" class="form-input" id="consumptionNewWeight" min="0" step="0.1" required>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" onclick="closeConsumptionModal()" data-i18n="modal.cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="filaments.apply_consumption">Apply</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Messages Modal -->
+    <div class="modal-overlay" id="messagesModal">
+        <div class="modal" style="width:560px;max-height:80vh;">
+            <div class="modal-header">
+                <h3 data-i18n="messages.title">Message Center</h3>
+                <button class="modal-close" onclick="closeMessagesModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <div class="messages-modal-body" id="messagesModalBody">
+                <div class="empty-state">
+                    <p data-i18n="messages.no_messages">No messages</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Robot Modal -->
+    <div class="modal-overlay" id="robotModal">
+        <div class="modal" style="width:500px;">
+            <div class="modal-header">
+                <h3 data-i18n="modal.robot_management">Robot Management</h3>
+                <button class="modal-close" onclick="closeRobotModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <form id="robotForm" onsubmit="addRobot(event)">
+                <div class="form-group">
+                    <label data-i18n="modal.robot_name">Robot Name *</label>
+                    <input type="text" class="form-input" id="robotName" placeholder="e.g.: Competition Bot 2026" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-i18n="modal.year">Year</label>
+                        <input type="text" class="form-input" id="robotYear" value="2026">
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="modal.type">Type</label>
+                        <select class="form-input" id="robotType">
+                            <option value="competition" data-i18n="modal.competition">Competition</option>
+                            <option value="practice" data-i18n="modal.practice">Practice</option>
+                            <option value="prototype" data-i18n="modal.prototype">Prototype</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.notes">Notes</label>
+                    <input type="text" class="form-input" id="robotNotes" placeholder="Optional notes">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" onclick="closeRobotModal()" data-i18n="modal.cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="modal.add_robot">Add Robot</button>
+                </div>
+            </form>
+            <div style="margin-top:16px;border-top:1px solid var(--border-color);padding-top:16px;">
+                <div style="font-size:12px;color:var(--text-muted);margin-bottom:8px;" data-i18n="modal.existing_robots">Existing Robots</div>
+                <div id="robotList" style="display:flex;flex-direction:column;gap:6px;"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Competition Modal -->
+    <div class="modal-overlay" id="competitionModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 data-i18n="modal.add_competition">Add Competition</h3>
+                <button class="modal-close" onclick="closeCompetitionModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <form id="competitionForm" onsubmit="addCompetition(event)">
+                <div class="form-group">
+                    <label data-i18n="modal.comp_name">Competition Name *</label>
+                    <input type="text" class="form-input" id="compName" placeholder="e.g.: FRC Shenzhen Regional" required>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-i18n="modal.start_date">Start Date</label>
+                        <input type="date" class="form-input" id="compStartDate">
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="modal.end_date">End Date</label>
+                        <input type="date" class="form-input" id="compEndDate">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.location">Location</label>
+                    <input type="text" class="form-input" id="compLocation" placeholder="e.g.: Shenzhen">
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.notes">Notes</label>
+                    <input type="text" class="form-input" id="compNotes" placeholder="Optional notes">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" onclick="closeCompetitionModal()" data-i18n="modal.cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="modal.add_competition">Add Competition</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- TBA Import Modal -->
+    <div class="modal-overlay" id="tbaImportModal">
+        <div class="modal tba-import-modal">
+            <div class="modal-header">
+                <h3 data-i18n="tba.import_events">Import from TBA</h3>
+                <button class="modal-close" onclick="manager.closeTBAImport()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <div class="tba-import-body">
+                <div class="tba-year-bar">
+                    <label data-i18n="tba.select_year">Select Year</label>
+                    <select class="form-input tba-year-select" id="tbaYearSelect" onchange="manager.loadTBAEvents(this.value)">
+                    </select>
+                </div>
+                <div class="tba-events-list" id="tbaEventsList">
+                    <div class="tba-loading" data-i18n="tba.loading">Loading events from TBA...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Filament Checkout Modal -->
+    <div class="modal-overlay" id="filamentCheckoutModal">
+        <div class="modal" style="max-width:440px;">
+            <div class="modal-header">
+                <h3 data-i18n="filaments.checkout_title">Check Out Filament</h3>
+                <button class="modal-close" onclick="manager.closeFilamentCheckoutModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <form onsubmit="manager.submitFilamentCheckout(event)">
+                <input type="hidden" id="checkoutFilamentId">
+                <div class="form-group">
+                    <label data-i18n="filaments.filament_label">Filament</label>
+                    <div id="checkoutFilamentName" style="padding:8px 0;font-weight:600;color:var(--text-primary);"></div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="filaments.person">Person</label>
+                    <input type="text" class="form-input" id="checkoutPerson" required placeholder="Name">
+                </div>
+                <div class="form-group">
+                    <label data-i18n="filaments.amount_grams">Amount (g)</label>
+                    <input type="number" class="form-input" id="checkoutAmount" min="1" required placeholder="100">
+                </div>
+                <div class="form-group">
+                    <label data-i18n="filaments.competition_optional">Competition (optional)</label>
+                    <select class="form-input" id="checkoutCompetition">
+                        <option value="">--</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.notes">Notes</label>
+                    <input type="text" class="form-input" id="checkoutNotes" placeholder="Optional">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" onclick="manager.closeFilamentCheckoutModal()" data-i18n="modal.cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="filaments.checkout">Check Out</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Filament Return Modal -->
+    <div class="modal-overlay" id="filamentReturnModal">
+        <div class="modal" style="max-width:440px;">
+            <div class="modal-header">
+                <h3 data-i18n="filaments.return_title">Return Filament</h3>
+                <button class="modal-close" onclick="manager.closeFilamentReturnModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                </button>
+            </div>
+            <form onsubmit="manager.submitFilamentReturn(event)">
+                <input type="hidden" id="returnFilamentId">
+                <div class="form-group">
+                    <label data-i18n="filaments.filament_label">Filament</label>
+                    <div id="returnFilamentName" style="padding:8px 0;font-weight:600;color:var(--text-primary);"></div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="filaments.person">Person</label>
+                    <input type="text" class="form-input" id="returnPerson" required placeholder="Name">
+                </div>
+                <div class="form-group">
+                    <label data-i18n="filaments.amount_grams">Amount (g)</label>
+                    <input type="number" class="form-input" id="returnAmount" min="1" required placeholder="100">
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.notes">Notes</label>
+                    <input type="text" class="form-input" id="returnNotes" placeholder="Optional">
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" onclick="manager.closeFilamentReturnModal()" data-i18n="modal.cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" data-i18n="filaments.return_filament">Return</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Part Modal -->
+    <div class="modal-overlay" id="partModalOverlay" style="display:none;" onclick="if(event.target===this)manager.closePartModal()">
+        <div class="modal" style="max-width:520px;">
+            <div class="modal-header">
+                <h3 id="partModalTitle" data-i18n="modal.add_part">Add Part</h3>
+                <button class="modal-close" onclick="manager.closePartModal()">&times;</button>
+            </div>
+            <form id="partForm" onsubmit="manager.savePart(event)">
+                <input type="hidden" id="partEditId">
+                <div class="form-group">
+                    <label data-i18n="modal.part_name">Part Name <span style="color:var(--danger);">*</span></label>
+                    <input type="text" class="form-input" id="partName" required placeholder="e.g.: Gearbox Housing">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-i18n="modal.category">Category</label>
+                        <input type="text" class="form-input" id="partCategory" placeholder="e.g.: Drivetrain Parts" list="partCategoryList">
+                        <datalist id="partCategoryList"></datalist>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="modal.rec_material">Recommended Material</label>
+                        <select class="form-input" id="partMaterial">
+                            <option value="PLA">PLA</option>
+                            <option value="PETG" selected>PETG</option>
+                            <option value="ABS">ABS</option>
+                            <option value="TPU">TPU</option>
+                            <option value="ASA">ASA</option>
+                            <option value="PC">PC</option>
+                            <option value="PA-CF">PA-CF</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.desc">Description</label>
+                    <input type="text" class="form-input" id="partDesc" data-i18n-placeholder="modal.desc_placeholder" placeholder="Brief description of part usage">
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-i18n="modal.est_time_min">Estimated Time (minutes)</label>
+                        <input type="number" class="form-input" id="partTime" min="0" value="30">
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="modal.filament_weight">Filament Weight (grams)</label>
+                        <input type="number" class="form-input" id="partGrams" min="0" value="20">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label data-i18n="modal.infill">Infill</label>
+                        <select class="form-input" id="partInfill">
+                            <option value="15%">15%</option>
+                            <option value="20%">20%</option>
+                            <option value="30%" selected>30%</option>
+                            <option value="40%">40%</option>
+                            <option value="50%">50%</option>
+                            <option value="60%">60%</option>
+                            <option value="100%">100%</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label data-i18n="modal.wall_layers">Wall Layers</label>
+                        <input type="number" class="form-input" id="partWalls" min="1" max="10" value="3">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.notes">Notes</label>
+                    <input type="text" class="form-input" id="partNotes" placeholder="Optional notes">
+                </div>
+                <div class="form-group">
+                    <label data-i18n="modal.sliced_files">Sliced Files</label>
+                    <div class="part-file-upload" onclick="manager.triggerPartFileUpload()">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                        <span data-i18n="modal.upload_sliced">Click to upload .gcode / .3mf file</span>
+                    </div>
+                    <input type="file" id="partFileInput" accept=".gcode,.3mf" style="display:none;" onchange="manager.handlePartFileUpload(event)" multiple>
+                    <div class="part-file-list" id="partFileList"></div>
+                </div>
+                <div class="modal-actions">
+                    <button type="button" class="btn btn-outline" onclick="manager.closePartModal()" data-i18n="modal.cancel">Cancel</button>
+                    <button type="submit" class="btn btn-primary" id="partSubmitBtn" data-i18n="modal.add_part">Add Part</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
+    <script src="/static/js/i18n.js"></script>
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<g id="flow-step-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="88 566 240 64" data-pptx-shape-name="flow-step-1" fill="#F2F5F8" stroke="#D9E0E7" stroke-width="1">
+<path d="M 88 566 L 296 566 L 328 598 L 296 630 L 88 630 L 120 598 Z"/>
+</g>
+<g id="flow-step-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="310 566 240 64" data-pptx-shape-name="flow-step-2" fill="#F2F5F8" stroke="#D9E0E7" stroke-width="1">
+<path d="M 310 566 L 518 566 L 550 598 L 518 630 L 310 630 L 342 598 Z"/>
+</g>
+<g id="flow-step-3" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="532 566 240 64" data-pptx-shape-name="flow-step-3" fill="#F2F5F8" stroke="#D9E0E7" stroke-width="1">
+<path d="M 532 566 L 740 566 L 772 598 L 740 630 L 532 630 L 564 598 Z"/>
+</g>
+<g id="flow-step-4" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="754 566 240 64" data-pptx-shape-name="flow-step-4" fill="#F2F5F8" stroke="#D9E0E7" stroke-width="1">
+<path d="M 754 566 L 962 566 L 994 598 L 962 630 L 754 630 L 786 598 Z"/>
+</g>
+<g id="flow-step-5" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="chevron" data-pptx-frame="976 566 240 64" data-pptx-shape-name="flow-step-5" fill="#F2F5F8" stroke="#D9E0E7" stroke-width="1">
+<path d="M 976 566 L 1184 566 L 1216 598 L 1184 630 L 976 630 L 1008 598 Z"/>
+</g>
+<g id="abstraction-arrow" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="690 426 40 40" data-pptx-shape-name="abstraction-arrow" fill="#E08A1E" stroke="none">
+<path d="M 690 436 L 710 436 L 710 426 L 730 446 L 710 466 L 710 456 L 690 456 Z"/>
+</g>
+<g id="next-arrow-1" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="438 420 32 32" data-pptx-shape-name="next-arrow-1" fill="#D9E0E7" stroke="none">
+<path d="M 438 428 L 454 428 L 454 420 L 470 436 L 454 452 L 454 444 L 438 444 Z"/>
+</g>
+<g id="next-arrow-2" data-pptx-authoring="preset" data-pptx-object="shape" data-pptx-prst="rightArrow" data-pptx-frame="832 420 32 32" data-pptx-shape-name="next-arrow-2" fill="#D9E0E7" stroke="none">
+<path d="M 832 428 L 848 428 L 848 420 L 864 436 L 848 452 L 848 444 L 832 444 Z"/>
+</g>

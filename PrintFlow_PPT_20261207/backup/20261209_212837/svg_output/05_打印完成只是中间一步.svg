@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" data-pptx-page-role="content" font-family="Microsoft YaHei, Arial, sans-serif">
+  <rect id="page-background" data-pptx-role="background" x="0" y="0" width="1280" height="720" fill="#FFFFFF" />
+  <rect id="baseline-rule" data-pptx-role="decoration" x="64" y="48" width="2" height="624" fill="#17324D" />
+
+  <g id="page-header" data-pptx-bounds="88 58 1128 96">
+    <text x="88" y="76" font-size="18" fill="#5A6876"><tspan fill="#17324D" font-weight="700">05</tspan> / 做出来的东西</text>
+    <text x="88" y="126" font-size="42" font-weight="700" fill="#17324D">文件打完，工作还没结束</text>
+    <rect x="88" y="150" width="1128" height="1" fill="#D9E0E7" />
+  </g>
+
+  <g id="file-evidence-plate" data-pptx-bounds="88 182 672 288">
+    <svg id="file-viewport" x="88" y="182" width="672" height="236" viewBox="0.06640625 0.23333333 0.87109375 0.54444444" preserveAspectRatio="none" overflow="hidden">
+      <image x="0" y="0" width="1" height="1" preserveAspectRatio="none" href="../images/image_004.jpeg" />
+    </svg>
+    <rect x="88" y="182" width="144.6" height="32.5" fill="#17324D" />
+    <text x="100" y="204" font-size="16" font-weight="700" fill="#FFFFFF">PrintFlow</text>
+    <text x="88" y="448" font-size="18" fill="#5A6876">文件管理界面：上传区与服务器文件列表</text>
+  </g>
+
+  <g id="state-chain" data-pptx-bounds="792 182 424 300">
+    <text x="792" y="204" font-size="18" fill="#5A6876">零件的状态链</text>
+    <rect x="805" y="240" width="2" height="210" fill="#D9E0E7" />
+    <circle cx="806" cy="240" r="16" fill="#17324D" />
+    <text x="806" y="246" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+    <text x="836" y="248" font-size="24" fill="#1E2833">需要打印</text>
+    <circle cx="806" cy="310" r="16" fill="#17324D" />
+    <text x="806" y="316" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+    <text x="836" y="318" font-size="24" fill="#1E2833">正在打印</text>
+    <circle cx="806" cy="380" r="16" fill="#17324D" />
+    <text x="806" y="386" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+    <text x="836" y="388" font-size="24" fill="#1E2833">已经完成</text>
+    <circle cx="806" cy="450" r="16" fill="#17324D" />
+    <text x="806" y="456" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+    <text x="836" y="458" font-size="24" fill="#1E2833">已经安装</text>
+  </g>
+
+  <g id="software-limit" data-pptx-bounds="88 500 552 104" font-size="24">
+    <text x="88" y="524" fill="#5A6876">很多打印软件管到「文件打完了」就结束</text>
+    <text x="88" y="560" fill="#1E2833">对我们来说，打完之后还要找到对应<tspan x="88" dy="32">零件、核对版本、交接、安装</tspan></text>
+  </g>
+
+  <g id="one-step-more" data-pptx-bounds="672 500 544 116">
+    <rect x="672" y="506" width="4" height="96" fill="#E08A1E" />
+    <text x="692" y="534" font-size="24" font-weight="700" fill="#17324D">PrintFlow 多管一步</text>
+    <text x="692" y="572" font-size="24" fill="#1E2833">记录文件对应哪个零件、谁负责、<tspan x="692" dy="32">现在处在哪一步</tspan></text>
+  </g>
+
+  <g id="page-footer" data-pptx-role="footer" data-pptx-bounds="88 660 1128 24" fill="#5A6876" font-size="16">
+    <text x="88" y="676">PrintFlow</text>
+    <text x="1216" y="676" text-anchor="end">05 / 13</text>
+  </g>
+</svg>

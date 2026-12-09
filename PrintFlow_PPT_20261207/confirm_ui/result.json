@@ -1,0 +1,69 @@
+{
+  "primary_language": "zh-CN",
+  "canvas": "ppt169",
+  "audience": "参加本次科创/AI 创意赛事的评委老师，具备理工与信息科技背景，关注作品是否来自真实需求、技术实现是否可信、以及是否具备推广价值。",
+  "communication_intent": "先讲清作品源自机器人备赛中的真实痛点，再展示系统已经能做什么以及我与 AI 各自承担什么，最后论证它为什么可以推广到机器人比赛之外的场景。顺序上先建立可信度，再谈推广。",
+  "audience_outcome": "评委理解作品来源真实、实现可信，看得到它在学校创客空间与打印农场等场景的推广空间，并接受目前尚未完成的部分是有边界而非缺失。",
+  "core_message": "PrintFlow 从机器人备赛的多打印机协作问题出发，抽象出设备、文件、任务、对象、责任人、版本六个与场景无关的要素，因此可以落到学校创客空间与打印农场；AI 承担实现，判断与验证由我完成。",
+  "delivery_context": "主要为有主讲的 8 分钟现场答辩，配 2 分钟问答；次要为评委赛后独立翻阅同一份文件。",
+  "artifact_afterlife": "作为参赛提交材料与评审依据，并留作项目后续迭代和对外介绍时的统一版本。",
+  "content_divergence": "来源材料与大纲中的事实和结构优先保留；允许在来源范围内重组节奏、补充过渡与标题措辞，不引入未经验证的新事实。",
+  "delivery_purpose": "balanced",
+  "page_count": "12-14",
+  "mode": "custom",
+  "mode_behavior": "以 narrative 作为整篇骨架，按备赛现场、真实混乱、做出系统、转折抽象、推广场景、诚实边界推进，标题写成推进剧情的判断句；在转折页与诚实边界页各设一次 pyramid 式结论闸门，先给判断再展开证据，其余页面不套用结论先行的模板。",
+  "visual_style": "custom",
+  "visual_style_behavior": "由 swiss-minimal 负责精确栅格、大留白与零装饰的平面结构，editorial 负责细规则、眉题与边注的层级；真实截图作为证据板挂在栅格上，不加阴影与渐变，色彩只标记结构与强调。",
+  "color": {
+    "name": "墨蓝与琥珀",
+    "palette": {
+      "background": "#FFFFFF",
+      "secondary_bg": "#F2F5F8",
+      "primary": "#17324D",
+      "accent": "#E08A1E",
+      "secondary_accent": "#4C7FA6",
+      "body_text": "#1E2833"
+    }
+  },
+  "icons": "tabler-outline",
+  "typography": {
+    "name": "微软雅黑 + Arial",
+    "heading": {
+      "css": "sans-serif",
+      "english": "Arial",
+      "primary": "Microsoft YaHei",
+      "sample_primary": "",
+      "sample_english": ""
+    },
+    "body": {
+      "css": "sans-serif",
+      "english": "Arial",
+      "primary": "Microsoft YaHei",
+      "sample_primary": "",
+      "sample_english": ""
+    },
+    "body_size": 24,
+    "sizes": {
+      "title": 42,
+      "subtitle": 32,
+      "annotation": 18
+    },
+    "note": "",
+    "body_size_unit": "px"
+  },
+  "image_usage": [
+    "provided"
+  ],
+  "image_notes": "五张真实截图是唯一权威图像来源：图1 备赛现场、图2 系统首页、图3 打印队列、图4 文件管理与上传、图6 AI 辅助开发记录，只用于对应的产品与过程页面，不裁掉关键信息、不改色。封面、章节页与推广场景页使用原生几何与示意图，不使用任何可能被误认为真实照片的图像。默认不使用 AI 生成图，避免插画被评委当作证据。若后续要补实拍，先留占位并标注待补。",
+  "proactive_speaker_notes": true,
+  "proactive_custom_animations": false,
+  "proactive_narration_audio": false,
+  "generation_mode": "split",
+  "refine_spec": false,
+  "design_spec_depth": "complete",
+  "stage": "final",
+  "status": "confirmed",
+  "stage1_sha256": "3ab5410271ea24c3dc4ea4bfb00250cf643f50630d91cf6c41f4d43bfd07575b",
+  "selection_sha256": "76b07205b35ad1061d57fc40c0e1430b6188fde3d9a1374fa48e85d3fb7ed5ee",
+  "confirmed_at": "2026-12-07T21:37:44"
+}

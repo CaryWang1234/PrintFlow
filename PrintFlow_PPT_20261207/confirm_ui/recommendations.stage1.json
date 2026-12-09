@@ -1,0 +1,37 @@
+{
+  "stage": "stage1",
+  "lang": "zh",
+  "primary_language": "zh-CN",
+  "revision": 1,
+  "template_options": {
+    "schema_version": 1,
+    "phase": "template",
+    "lang": "zh",
+    "default_mode": "free_design",
+    "explicit_workspace_roots": []
+  },
+  "recommend": {
+    "canvas": "ppt169"
+  },
+  "audience": {
+    "value": "参加本次科创/AI 创意赛事的评委老师，具备理工与信息科技背景，关注作品是否来自真实需求、技术实现是否可信、以及是否具备推广价值。"
+  },
+  "communication_intent": {
+    "value": "先讲清作品源自机器人备赛中的真实痛点，再展示系统已经能做什么以及我与 AI 各自承担什么，最后论证它为什么可以推广到机器人比赛之外的场景。顺序上先建立可信度，再谈推广。"
+  },
+  "audience_outcome": {
+    "value": "评委理解作品来源真实、实现可信，看得到它在学校创客空间与打印农场等场景的推广空间，并接受目前尚未完成的部分是有边界而非缺失。"
+  },
+  "core_message": {
+    "value": "PrintFlow 从机器人备赛的多打印机协作问题出发，抽象出设备、文件、任务、对象、责任人、版本六个与场景无关的要素，因此可以落到学校创客空间与打印农场；AI 承担实现，判断与验证由我完成。"
+  },
+  "delivery_context": {
+    "value": "主要为有主讲的 8 分钟现场答辩，配 2 分钟问答；次要为评委赛后独立翻阅同一份文件。"
+  },
+  "artifact_afterlife": {
+    "value": "作为参赛提交材料与评审依据，并留作项目后续迭代和对外介绍时的统一版本。"
+  },
+  "content_divergence": {
+    "value": "来源材料与大纲中的事实和结构优先保留；允许在来源范围内重组节奏、补充过渡与标题措辞，不引入未经验证的新事实。"
+  }
+}
