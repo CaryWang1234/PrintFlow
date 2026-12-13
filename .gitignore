@@ -25,3 +25,17 @@ __pycache__/
 /data/wan_mode
 /data/queue_files/*
 !/data/queue_files/.gitkeep
+
+# 本地 PPT、讲稿和项目说明交付文件
+*.pptx
+*.ppt
+*.docx
+*.doc
+*.pdf
+/PrintFlow_PPT_*/
+/PrintFlow项目说明*
+/作品设计说明-PrintFlow*
+/演讲PPT大纲-PrintFlow.md
+/PrintFlow演讲稿-3分钟.md
+/ppt_assets/
+/project_doc_assets/
